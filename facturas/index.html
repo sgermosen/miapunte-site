@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App para hacer facturas gratis en PDF | Mi Apunte</title>
+<meta name="description" content="Crea facturas y cotizaciones en PDF gratis y sin internet: numeración automática, impuestos y estados. Pensada para freelancers y pequeños negocios. Sin anuncios ni suscripción.">
+<meta name="keywords" content="app para hacer facturas gratis, facturas PDF, app de cotizaciones, facturas para pequeños negocios, hacer facturas en el celular, facturas sin internet, cotizaciones PDF android, numeración automática de facturas, Mi Apunte">
+<meta name="author" content="Starling Germosen">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://miapunte.com/facturas/">
+<link rel="alternate" hreflang="es" href="https://miapunte.com/facturas/">
+<link rel="icon" type="image/png" href="/assets/img/miapunte-icon.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miapunte.com/facturas/">
+<meta property="og:title" content="App para hacer facturas gratis en PDF | Mi Apunte">
+<meta property="og:description" content="Facturas y cotizaciones en PDF, gratis y sin internet. Numeración automática, impuestos y estados. Para freelancers y pequeños negocios.">
+<meta property="og:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<meta property="og:locale" content="es_ES">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="App para hacer facturas gratis en PDF | Mi Apunte">
+<meta name="twitter:description" content="Facturas y cotizaciones en PDF, gratis y sin internet. Numeración automática, impuestos y estados.">
+<meta name="twitter:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mi Apunte",
+      "url": "https://miapunte.com/facturas/",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Android 8.0+",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.miapunte.app",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.miapunte.app",
+      "sameAs": ["https://play.google.com/store/apps/details?id=com.miapunte.app"],
+      "description": "App para hacer facturas gratis y sin internet: facturas y cotizaciones con items e impuestos, numeración automática, estados (borrador, enviada, pagada, vencida) y exportación a PDF para enviar por WhatsApp o correo. Incluye control de ingresos y gastos del negocio con categorías, presupuestos, escaneo de recibos en el dispositivo, importación de estados de cuenta bancarios (CSV o PDF) y reportes con gráficos. Sin cuenta, sin servidores, sin anuncios y sin suscripción.",
+      "inLanguage": ["es", "en", "fr"],
+      "author": { "@type": "Person", "name": "Starling Germosen", "url": "https://sgermosen.com/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": "Facturas y cotizaciones con items e impuestos, numeración automática, estados de factura (borrador, enviada, pagada, vencida), exportación a PDF, control de ingresos y gastos con categorías y presupuestos, escaneo de recibos procesado en el dispositivo, importación de estados de cuenta del banco (CSV o PDF) con deshacer, reportes con gráficos, recordatorios recurrentes con agenda y calendario, respaldo y restauración, 3 idiomas, modo claro y oscuro, 100% sin internet",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es gratis de verdad? ¿Hay límite de facturas?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Es gratis y sin límite: haz todas las facturas y cotizaciones que necesites. No hay plan premium, no hay suscripción, no hay compras dentro de la app y no hay anuncios. Tampoco pide crear una cuenta." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito internet para hacer una factura?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Mi Apunte funciona 100% sin conexión: creas la factura, la app genera el PDF y todo queda guardado en tu teléfono. El internet solo lo usas cuando quieras enviar el PDF por WhatsApp o correo." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo ponerle el ITBIS u otro impuesto a la factura?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada factura y cotización admite impuestos: indicas el impuesto que aplicas (por ejemplo el ITBIS) y el total se calcula solo a partir de los items, cada uno con su cantidad y su precio." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo le mando la factura al cliente por WhatsApp?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Con un toque exportas la factura a PDF y se abre el menú de compartir de tu teléfono: eliges WhatsApp, correo o la app que uses con ese cliente, y listo. El cliente recibe un PDF limpio y profesional." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve también para cotizaciones?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Las cotizaciones se arman igual que las facturas: con sus items, sus impuestos, su numeración y su PDF para enviar. Así le pasas el precio al cliente por escrito antes de cerrar el trabajo." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Los datos de mis clientes y mis números se suben a algún lado?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Mi Apunte no tiene cuenta, ni servidores, ni rastreadores: tus facturas, tus clientes y las finanzas de tu negocio viven en una base de datos local dentro de tu teléfono. Además puedes exportar un respaldo completo cuando quieras y guardarlo donde tú decidas." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://miapunte.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Facturas y cotizaciones", "item": "https://miapunte.com/facturas/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0b1523; --bg2:#0f1d30; --card:#152840; --line:#22405f;
+  --txt:#e9f2fa; --mut:#a3bacf; --dim:#7c99b6;
+  --acc:#4FC3F7; --gold:#FF8F00; --green:#00C853; --red:#FF5252;
+  --grad:linear-gradient(100deg,#4FC3F7,#00C853);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+::selection{background:#4FC3F744}
+a{color:var(--acc);text-decoration:none}
+:where(a,button,summary):focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+[id]{scroll-margin-top:84px}
+img{max-width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:#0b1523cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.06rem;color:var(--txt)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--acc)}
+.nav-r{display:flex;gap:18px;align-items:center}
+.nav-r a{color:var(--mut);font-size:.9rem;font-weight:600;transition:color .2s}
+.nav-r a:hover{color:var(--txt)}
+.lang{border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:.8rem!important;font-weight:800!important;color:var(--txt)!important;transition:border-color .2s}
+.lang:hover{border-color:var(--acc)}
+.nav-cta{background:var(--grad);color:#0b1523!important;font-weight:800;padding:8px 18px;border-radius:99px;transition:filter .2s}
+.nav-cta:hover{filter:brightness(1.12)}
+@media(max-width:820px){.nav-r a:not(.lang):not(.nav-cta){display:none}}
+.hero{position:relative;padding:140px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:960px;height:720px;border-radius:50%;background:radial-gradient(circle,#4FC3F726,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-340px;left:-280px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,#00C8531d,transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:50px;align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.pill{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:99px;padding:6px 14px;background:#4FC3F722;color:var(--acc);border:1px solid #4FC3F755;margin-bottom:20px}
+h1{font-size:clamp(2.1rem,5vw,3.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-bottom:18px}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:var(--mut);font-size:1.07rem;max-width:56ch;margin-bottom:28px}
+.hero-shot{position:relative;display:flex;justify-content:center}
+.hero-shot::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:330px;height:330px;border-radius:50%;background:var(--grad);opacity:.2;filter:blur(70px);pointer-events:none}
+.hero-shot img{position:relative;z-index:1;max-width:min(300px,72vw);filter:drop-shadow(0 30px 60px #000c)}
+.badge-float{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);z-index:2;background:#0f1d30f2;border:1px solid var(--line);border-radius:12px;padding:8px 16px;font-size:.78rem;font-weight:700;white-space:nowrap;backdrop-filter:blur(8px)}
+.badge-float b{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:13px;font-weight:800;font-size:.97rem;transition:transform .15s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-p{background:var(--grad);color:#0b1523;box-shadow:0 10px 30px #4FC3F733}
+.btn-p:hover{box-shadow:0 14px 36px #4FC3F74d}
+.btn-o{border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.btn-o:hover{border-color:#4FC3F766}
+.btns{display:flex;gap:13px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;font-size:.84rem;color:var(--mut);font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:7px;background:#00C8530f;border:1px solid #00C85329;border-radius:99px;padding:5px 13px}
+.trust b{color:var(--green)}
+.statband{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stat-in{max-width:1080px;margin:0 auto;padding:30px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+@media(max-width:760px){.stat-in{grid-template-columns:repeat(2,1fr)}}
+.stat b{display:block;font-size:1.75rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:.84rem;font-weight:600}
+section{padding:80px 0}
+.tag{color:var(--gold);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900;letter-spacing:-.025em;margin:10px 0 14px}
+.sub2{color:var(--mut);max-width:66ch;margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.grid3{grid-template-columns:1fr}}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.fcard:hover{transform:translateY(-4px);border-color:#4FC3F755;box-shadow:0 16px 36px #00000055}
+.fcard .ic{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,#4FC3F71f,#00C85314);border:1px solid #4FC3F72e;font-size:1.4rem}
+.fcard h3{font-size:1.05rem;font-weight:800;margin:14px 0 6px}
+.fcard p{color:var(--mut);font-size:.9rem}
+.dark-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hero-feat{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero-feat{grid-template-columns:1fr}}
+.hero-feat img{max-width:min(300px,72vw);margin:0 auto;display:block;filter:drop-shadow(0 22px 48px #000a)}
+.chk{list-style:none;margin-top:20px}
+.chk li{color:var(--mut);font-size:.94rem;padding:7px 0 7px 30px;position:relative}
+.chk li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.chk li b{color:var(--txt)}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.shots{gap:12px}}
+.shots figure{margin:0}
+.shots img{filter:drop-shadow(0 16px 34px #00000077);transition:transform .2s}
+.shots figure:hover img{transform:translateY(-6px)}
+.shots figcaption{color:var(--dim);font-size:.8rem;font-weight:600;text-align:center;margin-top:10px}
+.privacy-box{background:linear-gradient(160deg,#152840,#0f1d30);border:1px solid var(--line);border-radius:22px;padding:44px;text-align:center;max-width:820px;margin:0 auto;box-shadow:0 24px 60px #00000040}
+.privacy-box .lock{display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:#4FC3F717;border:1px solid #4FC3F733;font-size:2rem}
+.privacy-box h2{margin-top:14px}
+.privacy-box p{color:var(--mut);max-width:60ch;margin:0 auto 22px}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:0 auto}
+.dl-grid-2{grid-template-columns:repeat(2,1fr);max-width:640px}
+@media(max-width:800px){.dl-grid,.dl-grid-2{grid-template-columns:1fr}}
+.apk-mini{font-size:.72rem;opacity:.45}
+.apk-mini:hover{opacity:.9}
+.dl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .2s,border-color .2s}
+.dl:hover{transform:translateY(-4px)}
+.dl:not(.live):hover{border-color:#4FC3F744}
+.dl.live{border-color:#00C85366;box-shadow:0 0 0 1px #00C85322,0 14px 40px #00c85315}
+.dl .ic{font-size:2.1rem}
+.dl h3{font-size:1.05rem;font-weight:800;margin-top:6px}
+.dl p{color:var(--mut);font-size:.85rem;margin-bottom:14px}
+.dl .btn{width:100%;justify-content:center;padding:12px 18px;font-size:.9rem}
+.soon{background:#ffffff0a;border:1px dashed var(--line);color:var(--dim)!important;cursor:default}
+.soon:hover{transform:none}
+.badge-soon{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:#FF8F0018;border:1px solid #FF8F0044;border-radius:99px;padding:3px 10px}
+.badge-live{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:#00C85318;border:1px solid #00C85344;border-radius:99px;padding:3px 10px}
+.apk-note{max-width:900px;margin:26px auto 0;background:#FF8F000d;border:1px solid #FF8F0033;border-radius:14px;padding:16px 20px;color:var(--mut);font-size:.86rem}
+.apk-note b{color:var(--txt)}
+.faq{max-width:820px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:12px;transition:border-color .2s}
+.faq details:hover{border-color:#4FC3F744}
+.faq details[open]{border-color:#4FC3F755}
+.faq summary{font-weight:800;cursor:pointer;font-size:1rem;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-weight:900;font-size:1.25rem;line-height:1;flex-shrink:0;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mut);margin-top:12px;font-size:.93rem}
+.cta-final{position:relative;text-align:center;padding:90px 0;overflow:hidden}
+.cta-final::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:780px;height:440px;border-radius:50%;background:radial-gradient(circle,#4FC3F71a,transparent 65%);pointer-events:none}
+.cta-final .wrap{position:relative;z-index:1}
+.cta-final p{color:var(--mut);margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:.85rem}
+.foot-in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-in a{color:var(--mut);transition:color .2s}
+.foot-in a:hover{color:var(--txt)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:no-preference){
+  .anim .rv:not(.on){opacity:0}
+  .anim .rv.on{animation:rise .55s cubic-bezier(.2,.7,.3,1) backwards}
+  .anim .grid3 .rv.on:nth-child(3n+2){animation-delay:.08s}
+  .anim .grid3 .rv.on:nth-child(3n){animation-delay:.16s}
+  .anim .shots .rv.on:nth-child(2){animation-delay:.08s}
+  .anim .shots .rv.on:nth-child(3){animation-delay:.16s}
+  .anim .shots .rv.on:nth-child(4){animation-delay:.24s}
+  .anim .dl-grid .rv.on:nth-child(2){animation-delay:.08s}
+  .anim .dl-grid .rv.on:nth-child(3){animation-delay:.16s}
+  .hero-shot img{animation:float 7s ease-in-out 2s infinite}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* ── Estilos propios de /facturas/ ── */
+.inv-mock{position:relative;z-index:1;width:min(340px,86vw);background:#f4f8fb;color:#22344a;border-radius:16px;padding:24px 22px;font-size:.82rem;box-shadow:0 30px 60px #000c;transform:rotate(-1.5deg)}
+.inv-mock .inv-head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid #22344a1a;padding-bottom:10px;margin-bottom:12px}
+.inv-mock .inv-head b{font-size:1rem;letter-spacing:.06em}
+.inv-mock .inv-num{font-weight:800;color:#1b6ea5}
+.inv-mock table{width:100%;border-collapse:collapse}
+.inv-mock td{padding:5px 0;border-bottom:1px solid #22344a12}
+.inv-mock td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.inv-mock .inv-tot td{border-bottom:none;font-weight:800;padding-top:9px;font-size:.92rem}
+.inv-mock .inv-tax td{color:#5a7189}
+.inv-chip{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:99px;padding:3px 11px}
+.chip-paid{background:#00C85322;color:#00953e;border:1px solid #00C85355}
+.chip-sent{background:#4FC3F722;color:#1b6ea5;border:1px solid #4FC3F766}
+.chip-draft{background:#7c99b622;color:#5a7189;border:1px solid #7c99b655}
+.chip-over{background:#FF525222;color:#c62828;border:1px solid #FF525255}
+.states-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;max-width:400px;margin:0 auto;box-shadow:0 22px 48px #000a}
+.states-card .row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line)}
+.states-card .row:last-child{border-bottom:none}
+.states-card .row small{display:block;color:var(--dim);font-size:.74rem;font-weight:600}
+.states-card .row b{font-size:.88rem}
+.states-card .inv-chip{flex-shrink:0}
+.states-card .chip-paid{background:#00C85320;color:var(--green)}
+.states-card .chip-sent{background:#4FC3F720;color:var(--acc)}
+.states-card .chip-draft{background:#7c99b620;color:var(--dim)}
+.states-card .chip-over{background:#FF525220;color:var(--red)}
+@media (prefers-reduced-motion:no-preference){.hero-shot .inv-mock{animation:float 7s ease-in-out 2s infinite}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="nav-in">
+    <a class="brand" href="/"><img src="/assets/img/miapunte-icon.png" alt="" width="30" height="30">Mi <span>Apunte</span></a>
+    <div class="nav-r">
+      <a href="/apuntes/">Apuntes</a>
+      <a href="/gastos/">Gastos</a>
+      <a href="/facturas/" aria-current="page" style="color:var(--txt)">Facturas</a>
+      <a href="/imagenes/">Imágenes</a>
+      <a href="/soporte/">Soporte</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-facturas" target="_blank" rel="noopener">Descargar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">🧾 Gratis · Sin internet · Sin suscripción</span>
+      <h1>Facturas y cotizaciones en PDF, <span>gratis y sin internet.</span></h1>
+      <p class="sub">Mi Apunte es una app para hacer facturas gratis desde tu teléfono: armas la factura o la cotización con sus items y sus impuestos en minutos, la numeración va sola, y el PDF sale listo para mandarlo por WhatsApp o correo. <b style="color:var(--txt)">Pensada para freelancers, colmados y pequeños negocios.</b></p>
+      <div class="btns">
+        <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-facturas" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+        <a class="btn btn-o" href="#funciones">Ver qué hace</a>
+      </div>
+      <div class="trust">
+        <span><b>✓</b> Sin suscripción</span>
+        <span><b>✓</b> Sin anuncios</span>
+        <span><b>✓</b> Sin cuenta</span>
+        <span><b>✓</b> 100% offline</span>
+      </div>
+    </div>
+    <div class="hero-shot" aria-hidden="true">
+      <div class="inv-mock">
+        <div class="inv-head"><b>FACTURA</b><span class="inv-num">No. 0042</span></div>
+        <table>
+          <tr><td>Instalación eléctrica</td><td>RD$ 4,500.00</td></tr>
+          <tr><td>Materiales (2 × 850)</td><td>RD$ 1,700.00</td></tr>
+          <tr class="inv-tax"><td>ITBIS (18%)</td><td>RD$ 1,116.00</td></tr>
+          <tr class="inv-tot"><td>Total</td><td>RD$ 7,316.00</td></tr>
+        </table>
+        <div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center">
+          <span class="inv-chip chip-paid">● Pagada</span>
+          <span style="font-size:.72rem;color:#5a7189;font-weight:600">PDF listo para enviar</span>
+        </div>
+      </div>
+      <div class="badge-float">🧾 <b>Numeración automática</b> · Total calculado solo</div>
+    </div>
+  </div>
+</header>
+
+<div class="statband">
+  <div class="stat-in">
+    <div class="stat"><b>RD$0</b><span>gratis, sin suscripción</span></div>
+    <div class="stat"><b>4</b><span>estados de factura</span></div>
+    <div class="stat"><b>1</b><span>toque para el PDF</span></div>
+    <div class="stat"><b>100%</b><span>sin conexión</span></div>
+  </div>
+</div>
+
+<section id="funciones">
+  <div class="wrap">
+    <span class="tag">Para facturar sin enredos</span>
+    <h2>Facturas para pequeños negocios, sin cuaderno y sin Excel.</h2>
+    <p class="sub2">Todo lo que necesitas para cobrar por escrito, en el mismo teléfono con el que atiendes a tus clientes.</p>
+    <div class="grid3">
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🧾</span><h3>Items e impuestos que se calculan solos</h3><p>Agregas cada renglón con su cantidad y su precio, le pones el impuesto que apliques (el ITBIS, por ejemplo) y el total sale solo. Sin calculadora y sin errores de suma.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🔢</span><h3>Numeración automática</h3><p>Cada factura y cada cotización recibe su número consecutivo sin que tengas que llevar la cuenta en un cuaderno. Se acabó el "¿por cuál íbamos?".</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">📋</span><h3>Cotizaciones para cerrar el trabajo</h3><p>Una app de cotizaciones dentro de la misma app: pasas el precio por escrito con items e impuestos, con su PDF, antes de comprometerte. El cliente ve seriedad desde el primer mensaje.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🚦</span><h3>Estados: sabes a quién cobrar</h3><p>Cada factura vive en un estado: borrador, enviada, pagada o vencida. De un vistazo sabes cuáles te deben y cuáles ya cerraste — sin repasar el chat de WhatsApp.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">📄</span><h3>PDF profesional por WhatsApp o correo</h3><p>Un toque y la factura se convierte en facturas PDF con buena cara: se abre el menú de compartir del teléfono y la mandas por WhatsApp, correo o donde el cliente prefiera.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">💵</span><h3>Los gastos del negocio, en la misma app</h3><p>Registra lo que entra y lo que sale con categorías y presupuestos. Lo que facturas y lo que gastas viven juntos, así que sabes si el negocio de verdad está dejando.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark-band">
+  <div class="wrap hero-feat">
+    <div>
+      <span class="tag">De la cotización al cobro</span>
+      <h2>El recorrido completo, sin salir de la app.</h2>
+      <p class="sub2" style="margin-bottom:0">El problema nunca es hacer una factura: es hacer la número cuarenta sin perder el hilo de cuáles cobraste. Mi Apunte te lleva el orden.</p>
+      <ul class="chk">
+        <li><b>Cotiza primero:</b> arma la cotización con items e impuestos y mándala en PDF</li>
+        <li><b>Factura en minutos:</b> renglones, cantidades, precios y el total calculado solo</li>
+        <li><b>Numeración automática:</b> el consecutivo va solo, factura tras factura</li>
+        <li><b>Marca el estado:</b> borrador, enviada, pagada o vencida — y sabes a quién darle seguimiento</li>
+        <li><b>Ponte un recordatorio</b> para el día de pasar a cobrar, con agenda y calendario en la misma app</li>
+      </ul>
+    </div>
+    <div>
+      <div class="states-card" role="img" aria-label="Lista ilustrativa de facturas con sus estados: pagada, enviada, vencida y borrador">
+        <div class="row"><span><b>Factura No. 0042</b><small>Ferretería El Progreso</small></span><span class="inv-chip chip-paid">● Pagada</span></div>
+        <div class="row"><span><b>Factura No. 0041</b><small>Salón Yubelkis</small></span><span class="inv-chip chip-sent">● Enviada</span></div>
+        <div class="row"><span><b>Factura No. 0040</b><small>Colmado La Esquina</small></span><span class="inv-chip chip-over">● Vencida</span></div>
+        <div class="row"><span><b>Cotización No. 0017</b><small>Repuestos Marino</small></span><span class="inv-chip chip-draft">● Borrador</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap hero-feat">
+    <div><img src="/assets/img/miapunte/07-finanzas.png" alt="Pantalla de finanzas de Mi Apunte con ingresos y gastos del negocio diferenciados" loading="lazy" decoding="async" width="800" height="1560"></div>
+    <div>
+      <span class="tag">El negocio completo</span>
+      <h2>No es solo facturar: es saber cómo va el negocio.</h2>
+      <p class="sub2" style="margin-bottom:0">La factura te dice cuánto entra. Mi Apunte también te dice cuánto se va — y en qué.</p>
+      <ul class="chk">
+        <li><b>Escanea los recibos</b> de tus compras con la cámara: la app lee comercio, monto y fecha, todo procesado en el dispositivo</li>
+        <li><b>Importa el estado de cuenta</b> del banco (CSV o PDF), elige qué movimientos entran y deshaz la importación si algo salió mal</li>
+        <li><b>Presupuestos por categoría</b> para que el gasto de mercancía no se te vaya de las manos</li>
+        <li><b>Reportes con gráficos</b> para ver el mes completo de un vistazo</li>
+        <li><b>Apuntes del negocio</b> en la misma app: pedidos, encargos, listas y hasta la contraseña por nota para lo delicado</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="gratis" class="dark-band">
+  <div class="wrap">
+    <div class="privacy-box rv">
+      <div class="lock" aria-hidden="true">🔐</div>
+      <h2>Gratis de verdad, y tuyo de verdad.</h2>
+      <p>Mi Apunte no tiene suscripción, no tiene anuncios y no tiene versión "premium" escondida. Tampoco tiene cuenta, ni servidores, ni rastreadores: <b style="color:var(--txt)">tus facturas, tus clientes y los números de tu negocio se quedan en tu teléfono</b>. Funciona completa en modo avión, y puedes exportar un respaldo cuando quieras y guardarlo donde tú decidas.</p>
+      <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-facturas" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="tag">Preguntas frecuentes</span>
+    <h2>Lo que preguntan los que facturan.</h2>
+    <div class="faq">
+      <details open>
+        <summary>¿Es gratis de verdad? ¿Hay límite de facturas?</summary>
+        <p>Es gratis y sin límite: haz todas las facturas y cotizaciones que necesites. No hay plan premium, no hay suscripción, no hay compras dentro de la app y no hay anuncios. Tampoco pide crear una cuenta.</p>
+      </details>
+      <details>
+        <summary>¿Necesito internet para hacer una factura?</summary>
+        <p>No. Mi Apunte funciona 100% sin conexión: creas la factura, la app genera el PDF y todo queda guardado en tu teléfono. El internet solo lo usas cuando quieras enviar el PDF por WhatsApp o correo.</p>
+      </details>
+      <details>
+        <summary>¿Puedo ponerle el ITBIS u otro impuesto a la factura?</summary>
+        <p>Sí. Cada factura y cotización admite impuestos: indicas el impuesto que aplicas (por ejemplo el ITBIS) y el total se calcula solo a partir de los items, cada uno con su cantidad y su precio.</p>
+      </details>
+      <details>
+        <summary>¿Cómo le mando la factura al cliente por WhatsApp?</summary>
+        <p>Con un toque exportas la factura a PDF y se abre el menú de compartir de tu teléfono: eliges WhatsApp, correo o la app que uses con ese cliente, y listo. El cliente recibe un PDF limpio y profesional.</p>
+      </details>
+      <details>
+        <summary>¿Sirve también para cotizaciones?</summary>
+        <p>Sí. Las cotizaciones se arman igual que las facturas: con sus items, sus impuestos, su numeración y su PDF para enviar. Así le pasas el precio al cliente por escrito antes de cerrar el trabajo.</p>
+      </details>
+      <details>
+        <summary>¿Los datos de mis clientes y mis números se suben a algún lado?</summary>
+        <p>No. Mi Apunte no tiene cuenta, ni servidores, ni rastreadores: tus facturas, tus clientes y las finanzas de tu negocio viven en una base de datos local dentro de tu teléfono. Además puedes exportar un respaldo completo cuando quieras y guardarlo donde tú decidas. Los detalles están en la <a href="/privacidad/">política de privacidad</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="cta-final">
+  <div class="wrap">
+    <h2>Tu próxima factura, <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">en minutos y en PDF.</span></h2>
+    <p>Gratis, sin cuenta, sin anuncios, sin suscripción. Android 8.0 o superior.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-facturas" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+      <a class="btn btn-o" href="/">Conocer Mi Apunte completa</a>
+    </div>
+  </div>
+</div>
+
+<section class="lcloud" aria-label="Mi Apunte para cada uso">
+<style>
+.lcloud{border-top:1px solid var(--line);padding:34px 0}
+.lcloud h2{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:0 0 14px}
+.lcloud ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px}
+.lcloud a{display:inline-block;color:var(--dim);font-size:.8rem;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:5px 13px;transition:color .2s,border-color .2s}
+.lcloud a:hover{color:var(--txt);border-color:#4FC3F766}
+</style>
+  <div class="wrap">
+    <h2>Mi Apunte para…</h2>
+    <ul>
+      <li><a href="/apuntes/">Apuntes</a></li>
+      <li><a href="/universitarios/">Universitarios</a></li>
+      <li><a href="/profesores/">Profesores</a></li>
+      <li><a href="/predicadores/">Predicadores</a></li>
+      <li><a href="/escritores/">Escritores</a></li>
+      <li><a href="/gastos/">Gastos</a></li>
+      <li><a href="/presupuesto/">Presupuesto</a></li>
+      <li><a href="/finanzas-personales/">Finanzas personales</a></li>
+      <li><a href="/facturas/">Facturas</a></li>
+      <li><a href="/cotizaciones/">Cotizaciones</a></li>
+      <li><a href="/negocios/">Negocios</a></li>
+      <li><a href="/emprendedores/">Emprendedores</a></li>
+      <li><a href="/imagenes/">Notas a imágenes</a></li>
+      <li><a href="/recetas/">Recetas</a></li>
+      <li><a href="/diario/">Diario</a></li>
+      <li><a href="/checklist/">Checklists</a></li>
+      <li><a href="/recordatorios/">Recordatorios</a></li>
+      <li><a href="/reuniones/">Reuniones</a></li>
+      <li><a href="/dictado/">Dictado por voz</a></li>
+      <li><a href="/plantillas/">Plantillas</a></li>
+      <li><a href="/sin-anuncios/">Sin anuncios</a></li>
+      <li><a href="/sin-internet/">Sin internet</a></li>
+      <li><a href="/blog/">Blog</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-in">
+    <span>Mi Apunte © <span id="y"></span> · Una app de <a href="https://sgermosen.com/">Starling Germosen</a></span>
+    <span>
+      <a href="/privacidad/">Privacidad</a> ·
+      <a href="/soporte/">Soporte</a> ·
+      <a href="/en/">English</a> ·
+      <a href="/fr/">Français</a> ·
+      <a href="https://sgermosen.com/">Portafolio</a> ·
+      <a class="apk-mini" href="https://github.com/sgermosen/sgermosen.github.io/releases/latest/download/MiApunte.apk" title="APK directo, firmado con la misma clave que la versión de Play">apk</a>
+    </span>
+  </div>
+</footer>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('anim');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

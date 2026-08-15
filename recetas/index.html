@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>App de recetas gratis: tu recetario digital | Mi Apunte</title>
+<meta name="description" content="Guarda las recetas de tu familia en un recetario digital: ingredientes, pasos, porciones y foto del plato. Compártelas como imagen o PDF. Gratis, sin anuncios y sin internet.">
+<meta name="keywords" content="app de recetas, guardar recetas, recetario digital, recetas de familia, app para guardar recetas, recetario app android, recetas sin internet, Mi Apunte">
+<meta name="author" content="Starling Germosen">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://miapunte.com/recetas/">
+<link rel="alternate" hreflang="es" href="https://miapunte.com/recetas/">
+<link rel="icon" type="image/png" href="/assets/img/miapunte-icon.png">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miapunte.com/recetas/">
+<meta property="og:title" content="App de recetas gratis: tu recetario digital | Mi Apunte">
+<meta property="og:description" content="Recetario digital con ingredientes, pasos, porciones y foto del plato. Comparte tus recetas como imagen o PDF. Gratis, sin anuncios y sin internet.">
+<meta property="og:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<meta property="og:locale" content="es_ES">
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="App de recetas gratis: tu recetario digital | Mi Apunte">
+<meta name="twitter:description" content="Recetario digital con ingredientes, pasos, porciones y foto del plato. Comparte como imagen o PDF. Gratis y sin anuncios.">
+<meta name="twitter:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Mi Apunte",
+      "url": "https://miapunte.com/recetas/",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Android 8.0+",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.miapunte.app",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.miapunte.app",
+      "description": "App de recetas gratis: recetario digital con un tipo de apunte Receta que incluye ingredientes, pasos, porciones y tiempo de preparación, foto del plato dentro de la nota, dictado por voz mientras cocinas, organización por Carpetas, Temas y Sub-temas, etiquetas, favoritos, búsqueda, y conversión de recetas en imágenes o PDF para compartirlas. Funciona sin internet, sin cuentas, sin anuncios y sin rastreadores.",
+      "inLanguage": ["es", "en", "fr"],
+      "author": { "@type": "Person", "name": "Starling Germosen", "url": "https://sgermosen.com/" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo guardo una receta en Mi Apunte?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Con el tipo de apunte Receta: tiene campos propios para los ingredientes, los pasos, las porciones y el tiempo de preparación, así que la receta queda ordenada y no como un párrafo suelto. Mientras escribes hay auto-guardado, sin botón Guardar." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo ponerle la foto del plato a la receta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Puedes agregar fotos dentro de la nota, así que la foto del plato terminado vive junto a sus ingredientes y sus pasos, no perdida en la galería." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo le paso una receta a mi familia?",
+          "acceptedAnswer": { "@type": "Answer", "text": "De dos formas: la conviertes en imágenes desde la misma app — con fondos, formatos de post, historia, horizontal o A4, y división automática en varias imágenes numeradas si es larga — o la exportas a PDF para imprimirla o mandarla como documento." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo dictar la receta en vez de escribirla?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sí. Tocas el micrófono y hablas; la app escribe frase tras frase hasta que lo pares — útil cuando tienes las manos ocupadas en la cocina. Usa el servicio de voz de tu propio teléfono (el mismo del teclado), y según el dispositivo ese servicio puede procesar la voz en línea. La app en sí no graba ni transmite el audio." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona sin internet? ¿Necesito crear una cuenta?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Funciona 100% sin conexión y no pide cuenta, correo ni registro. Tus recetas se guardan en tu teléfono, así que puedes consultarlas en la cocina aunque no haya señal." }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Pierdo mis recetas si cambio de teléfono o actualizo la app?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Al actualizar no se pierde nada: la versión nueva se instala encima y conserva todo. Y para cambiar de teléfono, en Ajustes exportas un respaldo completo de tu base de datos y lo restauras en el teléfono nuevo." }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://miapunte.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Recetas de familia", "item": "https://miapunte.com/recetas/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0b1523; --bg2:#0f1d30; --card:#152840; --line:#22405f;
+  --txt:#e9f2fa; --mut:#a3bacf; --dim:#7c99b6;
+  --acc:#4FC3F7; --gold:#FF8F00; --green:#00C853; --red:#FF5252;
+  --grad:linear-gradient(100deg,#4FC3F7,#00C853);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+::selection{background:#4FC3F744}
+a{color:var(--acc);text-decoration:none}
+:where(a,button,summary):focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+[id]{scroll-margin-top:84px}
+img{max-width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:#0b1523cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.06rem;color:var(--txt)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--acc)}
+.nav-r{display:flex;gap:18px;align-items:center}
+.nav-r a{color:var(--mut);font-size:.9rem;font-weight:600;transition:color .2s}
+.nav-r a:hover{color:var(--txt)}
+.lang{border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:.8rem!important;font-weight:800!important;color:var(--txt)!important;transition:border-color .2s}
+.lang:hover{border-color:var(--acc)}
+.nav-cta{background:var(--grad);color:#0b1523!important;font-weight:800;padding:8px 18px;border-radius:99px;transition:filter .2s}
+.nav-cta:hover{filter:brightness(1.12)}
+@media(max-width:820px){.nav-r a:not(.lang):not(.nav-cta){display:none}}
+.hero{position:relative;padding:140px 0 70px;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:960px;height:720px;border-radius:50%;background:radial-gradient(circle,#4FC3F726,transparent 65%);pointer-events:none}
+.hero::after{content:"";position:absolute;bottom:-340px;left:-280px;width:720px;height:720px;border-radius:50%;background:radial-gradient(circle,#00C8531d,transparent 65%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:50px;align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.pill{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:99px;padding:6px 14px;background:#4FC3F722;color:var(--acc);border:1px solid #4FC3F755;margin-bottom:20px}
+h1{font-size:clamp(2.1rem,5vw,3.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-bottom:18px}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{color:var(--mut);font-size:1.07rem;max-width:56ch;margin-bottom:28px}
+.hero-shot{position:relative;display:flex;justify-content:center}
+.hero-shot::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:330px;height:330px;border-radius:50%;background:var(--grad);opacity:.2;filter:blur(70px);pointer-events:none}
+.hero-shot img{position:relative;z-index:1;max-width:min(300px,72vw);filter:drop-shadow(0 30px 60px #000c)}
+.badge-float{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);z-index:2;background:#0f1d30f2;border:1px solid var(--line);border-radius:12px;padding:8px 16px;font-size:.78rem;font-weight:700;white-space:nowrap;backdrop-filter:blur(8px)}
+.badge-float b{color:var(--green)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:13px;font-weight:800;font-size:.97rem;transition:transform .15s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-p{background:var(--grad);color:#0b1523;box-shadow:0 10px 30px #4FC3F733}
+.btn-p:hover{box-shadow:0 14px 36px #4FC3F74d}
+.btn-o{border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.btn-o:hover{border-color:#4FC3F766}
+.btns{display:flex;gap:13px;flex-wrap:wrap}
+.trust{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;font-size:.84rem;color:var(--mut);font-weight:600}
+.trust span{display:inline-flex;align-items:center;gap:7px;background:#00C8530f;border:1px solid #00C85329;border-radius:99px;padding:5px 13px}
+.trust b{color:var(--green)}
+.statband{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stat-in{max-width:1080px;margin:0 auto;padding:30px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+@media(max-width:760px){.stat-in{grid-template-columns:repeat(2,1fr)}}
+.stat b{display:block;font-size:1.75rem;font-weight:900;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:.84rem;font-weight:600}
+section{padding:80px 0}
+.tag{color:var(--gold);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900;letter-spacing:-.025em;margin:10px 0 14px}
+.sub2{color:var(--mut);max-width:66ch;margin-bottom:40px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.grid3{grid-template-columns:1fr}}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.fcard:hover{transform:translateY(-4px);border-color:#4FC3F755;box-shadow:0 16px 36px #00000055}
+.fcard .ic{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,#4FC3F71f,#00C85314);border:1px solid #4FC3F72e;font-size:1.4rem}
+.fcard h3{font-size:1.05rem;font-weight:800;margin:14px 0 6px}
+.fcard p{color:var(--mut);font-size:.9rem}
+.dark-band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hero-feat{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero-feat{grid-template-columns:1fr}}
+.hero-feat img{max-width:min(300px,72vw);margin:0 auto;display:block;filter:drop-shadow(0 22px 48px #000a)}
+.chk{list-style:none;margin-top:20px}
+.chk li{color:var(--mut);font-size:.94rem;padding:7px 0 7px 30px;position:relative}
+.chk li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.chk li b{color:var(--txt)}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.shots{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.shots{gap:12px}}
+.shots figure{margin:0}
+.shots img{filter:drop-shadow(0 16px 34px #00000077);transition:transform .2s}
+.shots figure:hover img{transform:translateY(-6px)}
+.shots figcaption{color:var(--dim);font-size:.8rem;font-weight:600;text-align:center;margin-top:10px}
+.privacy-box{background:linear-gradient(160deg,#152840,#0f1d30);border:1px solid var(--line);border-radius:22px;padding:44px;text-align:center;max-width:820px;margin:0 auto;box-shadow:0 24px 60px #00000040}
+.privacy-box .lock{display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:#4FC3F717;border:1px solid #4FC3F733;font-size:2rem}
+.privacy-box h2{margin-top:14px}
+.privacy-box p{color:var(--mut);max-width:60ch;margin:0 auto 22px}
+.dl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:0 auto}
+.dl-grid-2{grid-template-columns:repeat(2,1fr);max-width:640px}
+@media(max-width:800px){.dl-grid,.dl-grid-2{grid-template-columns:1fr}}
+.apk-mini{font-size:.72rem;opacity:.45}
+.apk-mini:hover{opacity:.9}
+.dl{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .2s,border-color .2s}
+.dl:hover{transform:translateY(-4px)}
+.dl:not(.live):hover{border-color:#4FC3F744}
+.dl.live{border-color:#00C85366;box-shadow:0 0 0 1px #00C85322,0 14px 40px #00c85315}
+.dl .ic{font-size:2.1rem}
+.dl h3{font-size:1.05rem;font-weight:800;margin-top:6px}
+.dl p{color:var(--mut);font-size:.85rem;margin-bottom:14px}
+.dl .btn{width:100%;justify-content:center;padding:12px 18px;font-size:.9rem}
+.soon{background:#ffffff0a;border:1px dashed var(--line);color:var(--dim)!important;cursor:default}
+.soon:hover{transform:none}
+.badge-soon{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);background:#FF8F0018;border:1px solid #FF8F0044;border-radius:99px;padding:3px 10px}
+.badge-live{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:#00C85318;border:1px solid #00C85344;border-radius:99px;padding:3px 10px}
+.apk-note{max-width:900px;margin:26px auto 0;background:#FF8F000d;border:1px solid #FF8F0033;border-radius:14px;padding:16px 20px;color:var(--mut);font-size:.86rem}
+.apk-note b{color:var(--txt)}
+.faq{max-width:820px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:12px;transition:border-color .2s}
+.faq details:hover{border-color:#4FC3F744}
+.faq details[open]{border-color:#4FC3F755}
+.faq summary{font-weight:800;cursor:pointer;font-size:1rem;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-weight:900;font-size:1.25rem;line-height:1;flex-shrink:0;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--mut);margin-top:12px;font-size:.93rem}
+.cta-final{position:relative;text-align:center;padding:90px 0;overflow:hidden}
+.cta-final::before{content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:780px;height:440px;border-radius:50%;background:radial-gradient(circle,#4FC3F71a,transparent 65%);pointer-events:none}
+.cta-final .wrap{position:relative;z-index:1}
+.cta-final p{color:var(--mut);margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:.85rem}
+.foot-in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-in a{color:var(--mut);transition:color .2s}
+.foot-in a:hover{color:var(--txt)}
+.cloud{border-top:1px solid var(--line);padding:34px 0;font-size:.8rem}
+.cloud p{color:var(--dim);font-weight:700;margin-bottom:10px}
+.cloud a{color:var(--dim);margin:0 12px 6px 0;display:inline-block}
+.cloud a:hover{color:var(--mut)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:no-preference){
+  .anim .rv:not(.on){opacity:0}
+  .anim .rv.on{animation:rise .55s cubic-bezier(.2,.7,.3,1) backwards}
+  .anim .grid3 .rv.on:nth-child(3n+2){animation-delay:.08s}
+  .anim .grid3 .rv.on:nth-child(3n){animation-delay:.16s}
+  .anim .shots .rv.on:nth-child(2){animation-delay:.08s}
+  .anim .shots .rv.on:nth-child(3){animation-delay:.16s}
+  .anim .shots .rv.on:nth-child(4){animation-delay:.24s}
+  .anim .dl-grid .rv.on:nth-child(2){animation-delay:.08s}
+  .anim .dl-grid .rv.on:nth-child(3){animation-delay:.16s}
+  .hero-shot img{animation:float 7s ease-in-out 2s infinite}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="nav-in">
+    <a class="brand" href="/"><img src="/assets/img/miapunte-icon.png" alt="" width="30" height="30">Mi <span>Apunte</span></a>
+    <div class="nav-r">
+      <a href="/">Inicio</a>
+      <a href="/apuntes/">Apuntes</a>
+      <a href="/gastos/">Gastos</a>
+      <a href="/facturas/">Facturas</a>
+      <a href="/imagenes/">Imágenes</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-recetas" target="_blank" rel="noopener">Descargar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">🍲 Recetario digital · Gratis · Sin anuncios</span>
+      <h1>Tus recetas de familia, <span>ordenadas y para siempre.</span></h1>
+      <p class="sub">Mi Apunte es una app de recetas con un tipo de apunte hecho para cocinar: <b style="color:var(--txt)">ingredientes, pasos, porciones y tiempo, cada cosa en su campo</b> — más la foto del plato dentro de la misma nota. Y cuando alguien te pida la receta, se la mandas como imagen o PDF. Gratis, sin anuncios y sin internet.</p>
+      <div class="btns">
+        <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-recetas" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+        <a class="btn btn-o" href="#receta">Ver cómo funciona</a>
+      </div>
+      <div class="trust">
+        <span><b>✓</b> Gratis</span>
+        <span><b>✓</b> Sin anuncios</span>
+        <span><b>✓</b> Sin cuenta</span>
+        <span><b>✓</b> Sin internet</span>
+      </div>
+    </div>
+    <div class="hero-shot">
+      <img src="/assets/img/miapunte/02-apuntes.png" alt="Recetas guardadas y organizadas en la app Mi Apunte" width="800" height="1560" fetchpriority="high" decoding="async">
+      <div class="badge-float">🍲 <b>Tipo Receta</b> · Ingredientes, pasos, porciones y tiempo</div>
+    </div>
+  </div>
+</header>
+
+<div class="statband">
+  <div class="stat-in">
+    <div class="stat"><b>8</b><span>tipos de apunte (uno es Receta)</span></div>
+    <div class="stat"><b>4</b><span>formatos de imagen para compartir</span></div>
+    <div class="stat"><b>0</b><span>anuncios y compras</span></div>
+    <div class="stat"><b>100%</b><span>sin internet</span></div>
+  </div>
+</div>
+
+<section id="receta">
+  <div class="wrap hero-feat">
+    <div>
+      <span class="tag">El tipo Receta</span>
+      <h2>Una receta no es un párrafo: tiene ingredientes y pasos.</h2>
+      <p class="sub2" style="margin-bottom:0">Guardar recetas en el chat contigo mismo o en notas de texto plano termina siempre igual: no encuentras la cantidad exacta, ni recuerdas si eran 30 o 45 minutos. En Mi Apunte el apunte tipo Receta le da a cada cosa su lugar.</p>
+      <ul class="chk">
+        <li><b>Ingredientes</b> en su propia lista, con las cantidades a la vista</li>
+        <li><b>Pasos</b> de preparación en orden, para seguirlos sin perderte</li>
+        <li><b>Porciones y tiempo</b> de preparación, antes de encender la estufa</li>
+        <li><b>La foto del plato</b> dentro de la misma nota, no perdida en la galería</li>
+        <li><b>Auto-guardado:</b> si te llaman a mitad de receta, no se pierde nada</li>
+      </ul>
+    </div>
+    <div><img src="/assets/img/miapunte/01-dashboard.png" alt="Pantalla de inicio de Mi Apunte con carpetas y apuntes organizados" loading="lazy" decoding="async" width="800" height="1560"></div>
+  </div>
+</section>
+
+<section class="dark-band">
+  <div class="wrap hero-feat">
+    <div>
+      <span class="tag">Para compartir</span>
+      <h2>La receta de la abuela, lista para mandar.</h2>
+      <p class="sub2" style="margin-bottom:0">Cuando en el grupo de la familia piden "la receta del bizcocho", ya no mandas una foto borrosa del cuaderno: conviertes la receta en <b style="color:var(--txt)">imágenes bonitas o en un PDF</b>, directo desde la app.</p>
+      <ul class="chk">
+        <li><b>Fondos y estilos</b> para que la receta se vea bien, no como captura</li>
+        <li><b>Formatos listos:</b> post, historia, horizontal o A4 según dónde la compartas</li>
+        <li><b>División automática</b> en varias imágenes numeradas si la receta es larga</li>
+        <li><b>Marca de agua</b> opcional, para que se sepa que la receta es tuya</li>
+        <li><b>Export a PDF</b> para imprimirla o guardarla como documento</li>
+      </ul>
+    </div>
+    <div><img src="/assets/img/miapunte/04-imagen.png" alt="Conversión de una receta en imagen para compartir en Mi Apunte" loading="lazy" decoding="async" width="800" height="1560"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <span class="tag">Tu recetario</span>
+    <h2>Un recetario digital que sí se deja usar en la cocina.</h2>
+    <p class="sub2">Todo lo demás que necesita quien cocina de verdad: manos ocupadas, despensa por revisar y recetas que se heredan.</p>
+    <div class="grid3">
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🎤</span><h3>Dicta con las manos en la masa</h3><p>Toca el micrófono y dicta el paso mientras cocinas: la app escribe frase tras frase hasta que lo pares. Usa el servicio de voz de tu propio teléfono, el mismo del teclado.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">📂</span><h3>Recetario en orden</h3><p>Carpetas, temas y sub-temas: <b style="color:var(--txt)">Recetario → Postres → Bizcochos</b>. Cada receta en su lugar, no todas en un solo montón.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🔎</span><h3>Búsqueda que encuentra</h3><p>Busca por nombre o por lo que recuerdes del texto, y marca como favoritas o ancladas las recetas que haces cada semana.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🏷️</span><h3>Etiquetas útiles</h3><p>"Sin horno", "rápidas", "para cumpleaños": etiqueta tus recetas y filtra la lista con un toque, sin duplicados por mayúsculas o acentos.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">✅</span><h3>La compra como checklist</h3><p>La lista del súper va en un apunte tipo checklist: marcas cada ingrediente al echarlo al carrito.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">📋</span><h3>Plantillas propias</h3><p>Guarda tu formato de receta como plantilla y repítelo: todas tus recetas con la misma estructura, siempre.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🗑️</span><h3>Papelera + versiones</h3><p>Si borras una receta sin querer, se recupera de la papelera. Y si "mejoraste" la receta y quedó peor, el historial de versiones te devuelve la original.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">🔗</span><h3>Recetas conectadas</h3><p>Vincula notas entre sí, estilo wiki: la salsa base enlazada desde cada receta que la usa, sin copiarla diez veces.</p></div>
+      <div class="fcard rv"><span class="ic" aria-hidden="true">💾</span><h3>Tu recetario es tuyo</h3><p>Exporta un respaldo completo cuando quieras y guárdalo donde tú decidas. Las recetas de tu familia no dependen de ninguna nube.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark-band">
+  <div class="wrap">
+    <div class="privacy-box rv">
+      <div class="lock" aria-hidden="true">🍲</div>
+      <h2>Las recetas de tu familia no son datos para vender.</h2>
+      <p>Mi Apunte no pide cuenta, no tiene servidores y no muestra anuncios entre tus recetas. Todo se guarda en tu teléfono y <b style="color:var(--txt)">funciona 100% sin internet</b>: en la cocina sin señal, tus recetas siguen ahí.</p>
+      <ul class="chk" style="text-align:left;max-width:560px;margin:22px auto">
+        <li><b>Cero anuncios y cero compras:</b> nada te interrumpe entre el paso 3 y el 4</li>
+        <li><b>Cero cuentas:</b> instalas y guardas tu primera receta, sin registro</li>
+        <li><b>Cero nube:</b> tus recetas viven en tu teléfono, no en un servidor ajeno</li>
+        <li><b>Respaldo exportable:</b> una copia completa de tu recetario, donde tú decidas</li>
+        <li><b>En tu idioma:</b> español, inglés y francés, con tema claro y oscuro</li>
+      </ul>
+      <a class="btn btn-o" href="/#privacidad">Ver por qué es privada de verdad</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="tag">Preguntas frecuentes</span>
+    <h2>Lo que pregunta quien cocina.</h2>
+    <div class="faq">
+      <details open>
+        <summary>¿Cómo guardo una receta en Mi Apunte?</summary>
+        <p>Con el tipo de apunte <b>Receta</b>: tiene campos propios para los ingredientes, los pasos, las porciones y el tiempo de preparación, así que la receta queda ordenada y no como un párrafo suelto. Mientras escribes hay auto-guardado, sin botón Guardar.</p>
+      </details>
+      <details>
+        <summary>¿Puedo ponerle la foto del plato a la receta?</summary>
+        <p>Sí. Puedes agregar fotos dentro de la nota, así que la foto del plato terminado vive junto a sus ingredientes y sus pasos, no perdida en la galería.</p>
+      </details>
+      <details>
+        <summary>¿Cómo le paso una receta a mi familia?</summary>
+        <p>De dos formas: la conviertes en imágenes desde la misma app — con fondos, formatos de post, historia, horizontal o A4, y división automática en varias imágenes numeradas si es larga — o la exportas a PDF para imprimirla o mandarla como documento.</p>
+      </details>
+      <details>
+        <summary>¿Puedo dictar la receta en vez de escribirla?</summary>
+        <p>Sí. Tocas el micrófono y hablas; la app escribe frase tras frase hasta que lo pares — útil cuando tienes las manos ocupadas en la cocina. Usa el servicio de voz de tu propio teléfono (el mismo del teclado), y según el dispositivo ese servicio puede procesar la voz en línea. La app en sí no graba ni transmite el audio.</p>
+      </details>
+      <details>
+        <summary>¿Funciona sin internet? ¿Necesito crear una cuenta?</summary>
+        <p>Funciona 100% sin conexión y no pide cuenta, correo ni registro. Tus recetas se guardan en tu teléfono, así que puedes consultarlas en la cocina aunque no haya señal.</p>
+      </details>
+      <details>
+        <summary>¿Pierdo mis recetas si cambio de teléfono o actualizo la app?</summary>
+        <p>Al actualizar no se pierde nada: la versión nueva se instala encima y conserva todo. Y para cambiar de teléfono, en Ajustes exportas un <b>respaldo completo</b> de tu base de datos y lo restauras en el teléfono nuevo.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="cta-final">
+  <div class="wrap">
+    <h2>La receta de la abuela merece algo mejor <span style="background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent">que un papel manchado de aceite.</span></h2>
+    <p>Gratis, sin anuncios y sin cuenta. Android 8.0 o superior.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dlp-recetas" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+      <a class="btn btn-o" href="/">Conocer todo lo que hace Mi Apunte</a>
+    </div>
+  </div>
+</div>
+
+<div class="cloud">
+  <div class="wrap">
+    <p>Mi Apunte para…</p>
+    <a href="/apuntes/">Apuntes</a>
+    <a href="/universitarios/">Universitarios</a>
+    <a href="/profesores/">Profesores</a>
+    <a href="/predicadores/">Predicadores</a>
+    <a href="/escritores/">Escritores</a>
+    <a href="/gastos/">Gastos</a>
+    <a href="/presupuesto/">Presupuesto</a>
+    <a href="/finanzas-personales/">Finanzas personales</a>
+    <a href="/facturas/">Facturas</a>
+    <a href="/cotizaciones/">Cotizaciones</a>
+    <a href="/negocios/">Negocios</a>
+    <a href="/emprendedores/">Emprendedores</a>
+    <a href="/imagenes/">Imágenes</a>
+    <a href="/recetas/">Recetas</a>
+    <a href="/diario/">Diario</a>
+    <a href="/checklist/">Checklist</a>
+    <a href="/recordatorios/">Recordatorios</a>
+    <a href="/reuniones/">Reuniones</a>
+    <a href="/dictado/">Dictado</a>
+    <a href="/plantillas/">Plantillas</a>
+    <a href="/sin-anuncios/">Sin anuncios</a>
+    <a href="/sin-internet/">Sin internet</a>
+    <a href="/blog/">Blog</a>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-in">
+    <span>Mi Apunte © <span id="y"></span> · Una app de <a href="https://sgermosen.com/">Starling Germosen</a></span>
+    <span>
+      <a href="/privacidad/">Privacidad</a> ·
+      <a href="/soporte/">Soporte</a> ·
+      <a href="/en/">English</a> ·
+      <a href="/fr/">Français</a> ·
+      <a href="https://sgermosen.com/">Portafolio</a> ·
+      <a class="apk-mini" href="https://github.com/sgermosen/sgermosen.github.io/releases/latest/download/MiApunte.apk" title="APK directo, firmado con la misma clave que la versión de Play">apk</a>
+    </span>
+  </div>
+</footer>
+<script>
+document.getElementById('y').textContent = new Date().getFullYear();
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.documentElement.classList.add('anim');
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog de Mi Apunte — Notas, gastos y privacidad sin complicaciones</title>
+<meta name="description" content="Guías prácticas sobre apps de notas sin anuncios, control de gastos sin internet y cómo convertir tus apuntes en imágenes para compartir. Del equipo de Mi Apunte.">
+<meta name="author" content="Mi Apunte">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://miapunte.com/blog/">
+<link rel="alternate" hreflang="es" href="https://miapunte.com/blog/">
+<link rel="icon" type="image/png" href="/assets/img/miapunte-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://miapunte.com/blog/">
+<meta property="og:title" content="Blog de Mi Apunte">
+<meta property="og:description" content="Guías prácticas sobre notas, gastos y privacidad: apps sin anuncios, presupuesto sin internet y apuntes convertidos en imágenes.">
+<meta property="og:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog de Mi Apunte">
+<meta name="twitter:description" content="Guías prácticas sobre notas, gastos y privacidad sin complicaciones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "name": "Blog de Mi Apunte",
+      "url": "https://miapunte.com/blog/",
+      "inLanguage": "es",
+      "publisher": { "@type": "Organization", "name": "Mi Apunte", "url": "https://miapunte.com/" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Mi Apunte", "item": "https://miapunte.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://miapunte.com/blog/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0b1523; --bg2:#0f1d30; --card:#152840; --line:#22405f;
+  --txt:#e9f2fa; --mut:#a3bacf; --dim:#7c99b6;
+  --acc:#4FC3F7; --gold:#FF8F00; --green:#00C853; --red:#FF5252;
+  --grad:linear-gradient(100deg,#4FC3F7,#00C853);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,sans-serif;line-height:1.65;overflow-x:hidden}
+::selection{background:#4FC3F744}
+a{color:var(--acc);text-decoration:none}
+:where(a,button,summary):focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+[id]{scroll-margin-top:84px}
+img{max-width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:#0b1523cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.06rem;color:var(--txt)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--acc)}
+.nav-r{display:flex;gap:18px;align-items:center}
+.nav-r a{color:var(--mut);font-size:.9rem;font-weight:600;transition:color .2s}
+.nav-r a:hover{color:var(--txt)}
+.nav-cta{background:var(--grad);color:#0b1523!important;font-weight:800;padding:8px 18px;border-radius:99px;transition:filter .2s}
+.nav-cta:hover{filter:brightness(1.12)}
+@media(max-width:820px){.nav-r a:not(.nav-cta){display:none}}
+.hero-blog{position:relative;padding:150px 0 40px;overflow:hidden}
+.hero-blog::before{content:"";position:absolute;top:-320px;left:50%;transform:translateX(-50%);width:960px;height:720px;border-radius:50%;background:radial-gradient(circle,#4FC3F726,transparent 65%);pointer-events:none}
+.pill{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:99px;padding:6px 14px;background:#4FC3F722;color:var(--acc);border:1px solid #4FC3F755;margin-bottom:20px}
+h1{font-size:clamp(2.1rem,5vw,3.1rem);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-bottom:16px}
+h1 span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--mut);font-size:1.05rem;max-width:60ch}
+.posts{padding:40px 0 90px;position:relative;z-index:1}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.pgrid{grid-template-columns:1fr}}
+.bcard{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.bcard:hover{transform:translateY(-4px);border-color:#4FC3F755;box-shadow:0 16px 36px #00000055}
+.bcard .ic{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:13px;background:linear-gradient(135deg,#4FC3F71f,#00C85314);border:1px solid #4FC3F72e;font-size:1.4rem}
+.bcard time{color:var(--dim);font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:16px}
+.bcard h2{font-size:1.15rem;font-weight:800;letter-spacing:-.015em;margin:6px 0 10px;line-height:1.35}
+.bcard h2 a{color:var(--txt);transition:color .2s}
+.bcard h2 a:hover{color:var(--acc)}
+.bcard p{color:var(--mut);font-size:.9rem;flex:1}
+.bcard .more{margin-top:16px;font-weight:800;font-size:.88rem}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:13px;font-weight:800;font-size:.97rem;transition:transform .15s,box-shadow .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.btn-p{background:var(--grad);color:#0b1523;box-shadow:0 10px 30px #4FC3F733}
+.btn-p:hover{box-shadow:0 14px 36px #4FC3F74d}
+.cta-final{position:relative;text-align:center;padding:70px 0 90px;overflow:hidden;border-top:1px solid var(--line);background:var(--bg2)}
+.cta-final h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:900;letter-spacing:-.02em;margin-bottom:10px}
+.cta-final p{color:var(--mut);margin-bottom:28px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:.85rem}
+.foot-in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-in a{color:var(--mut);transition:color .2s}
+.foot-in a:hover{color:var(--txt)}
+.apk-mini{font-size:.72rem;opacity:.45}
+.apk-mini:hover{opacity:.9}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="nav-in">
+    <a class="brand" href="/"><img src="/assets/img/miapunte-icon.png" alt="" width="30" height="30">Mi <span>Apunte</span></a>
+    <div class="nav-r">
+      <a href="/">Inicio</a>
+      <a href="/blog/" aria-current="page">Blog</a>
+      <a href="/soporte/">Soporte</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.miapunte.app" target="_blank" rel="noopener">Descargar</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero-blog">
+  <div class="wrap">
+    <span class="pill">✍️ Guías prácticas</span>
+    <h1>Blog de <span>Mi Apunte</span></h1>
+    <p class="sub">Ideas concretas para organizar tus notas, llevar tus gastos y proteger tus datos — sin depender de la nube, de una cuenta ni de la publicidad de nadie.</p>
+  </div>
+</header>
+
+<main class="posts">
+  <div class="wrap">
+    <div class="pgrid">
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🚫</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/apps-de-notas-sin-anuncios/">Las mejores apps de notas sin anuncios (2026)</a></h2>
+        <p>Revisamos 6 apps populares de notas en español en Google Play y todas muestran el badge "Contiene anuncios". Qué mirar en una ficha antes de instalar y qué alternativas honestas existen.</p>
+        <a class="more" href="/blog/apps-de-notas-sin-anuncios/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">💵</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/gastos-sin-internet/">Cómo llevar tus gastos sin internet (y sin darle tus datos a nadie)</a></h2>
+        <p>Un método de presupuesto simple que sí se sostiene en el tiempo, y cómo quitarle la fricción: escanear recibos e importar tu estado de cuenta sin que nada salga de tu teléfono.</p>
+        <a class="more" href="/blog/gastos-sin-internet/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🖼️</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/convierte-apuntes-en-imagenes/">Convierte tus apuntes en imágenes para compartir</a></h2>
+        <p>Resúmenes de clase, frases, anuncios de tu negocio o devocionales: cómo pasar de texto plano a imágenes con formato de post, historia o A4, con carrusel automático para textos largos.</p>
+        <a class="more" href="/blog/convierte-apuntes-en-imagenes/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🏫</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/material-de-clase-en-imagenes/">Material de clase que tus estudiantes sí van a leer</a></h2>
+        <p>Por qué un resumen visual compartido en el grupo de la clase funciona mejor que un PDF de 20 páginas, cómo armarlo en minutos y cómo convertirlo en imágenes o PDF imprimible.</p>
+        <a class="more" href="/blog/material-de-clase-en-imagenes/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">✏️</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/como-tomar-apuntes-bonitos/">Cómo tomar apuntes bonitos (y que sí sirvan para estudiar)</a></h2>
+        <p>Técnicas reales: Cornell simplificado, esquemas, colores con criterio — y cómo compartir tu resumen como imágenes con el grupo de estudio sin pelearte con apps de diseño.</p>
+        <a class="more" href="/blog/como-tomar-apuntes-bonitos/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🍲</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/organiza-tus-recetas/">Organiza tus recetas de familia antes de que se pierdan</a></h2>
+        <p>Cómo rescatar las recetas que viven en libretas, chats y memoria: transcribirlas con ingredientes, pasos y porciones, fotografiar el plato y compartirlas como imagen o PDF.</p>
+        <a class="more" href="/blog/organiza-tus-recetas/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🧾</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/como-hacer-facturas-pdf-gratis/">Cómo hacer facturas en PDF gratis desde tu teléfono</a></h2>
+        <p>Qué debe llevar una factura simple, los errores más comunes de freelancers y pequeños negocios, y el flujo completo para crearla en el celular y mandarla por WhatsApp.</p>
+        <a class="more" href="/blog/como-hacer-facturas-pdf-gratis/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">📊</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/metodo-presupuesto-simple/">Un método de presupuesto simple que sí vas a mantener</a></h2>
+        <p>Presupuesto por categorías con montos topes, basado en la regla 50/30/20 adaptada a LATAM: por qué fallan los presupuestos y cómo hacerlo visible día a día con barras de progreso.</p>
+        <a class="more" href="/blog/metodo-presupuesto-simple/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">🎤</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/notas-por-voz/">Notas por voz: dicta tus ideas sin soltar lo que estás haciendo</a></h2>
+        <p>Cuándo dictar gana a teclear, cómo funciona el dictado continuo frase a frase según el tipo de apunte, y qué hace tu teléfono versus qué hace la app con tu voz.</p>
+        <a class="more" href="/blog/notas-por-voz/">Leer la guía →</a>
+      </article>
+      <article class="bcard">
+        <span class="ic" aria-hidden="true">📖</span>
+        <time datetime="2026-08-14">14 de agosto, 2026</time>
+        <h2><a href="/blog/sermon-en-imagenes/">Del sermón a imágenes: comparte el mensaje con tu congregación</a></h2>
+        <p>Cómo estructurar el sermón en secciones, elegir las frases clave y convertirlas en imágenes para el grupo de WhatsApp de la iglesia o afiches A4 — sin diseñar nada.</p>
+        <a class="more" href="/blog/sermon-en-imagenes/">Leer la guía →</a>
+      </article>
+    </div>
+  </div>
+</main>
+
+<div class="cta-final">
+  <div class="wrap">
+    <h2>Todo lo que lees aquí, lo haces con Mi Apunte.</h2>
+    <p>Gratis, sin cuenta, sin anuncios y sin internet. Android 8.0 o superior.</p>
+    <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+  </div>
+</div>
+
+<footer>
+  <div class="foot-in">
+    <span>Mi Apunte © <span id="y"></span> · Una app de <a href="https://sgermosen.com/">Starling Germosen</a></span>
+    <span>
+      <a href="/">Inicio</a> ·
+      <a href="/blog/">Blog</a> ·
+      <a href="/privacidad/">Privacidad</a> ·
+      <a href="/soporte/">Soporte</a> ·
+      <a class="apk-mini" href="https://github.com/sgermosen/sgermosen.github.io/releases/latest/download/MiApunte.apk" title="APK directo, firmado con la misma clave que la versión de Play">apk</a>
+    </span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

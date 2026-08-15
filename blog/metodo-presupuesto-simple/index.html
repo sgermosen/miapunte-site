@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Un método de presupuesto simple que sí vas a mantener | Blog de Mi Apunte</title>
+<meta name="description" content="Un método de presupuesto por categorías con montos topes, basado en la regla 50/30/20 adaptada a LATAM: por qué fallan los presupuestos y cómo hacerlo visible día a día con barras de progreso.">
+<meta name="author" content="Mi Apunte">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://miapunte.com/blog/metodo-presupuesto-simple/">
+<link rel="alternate" hreflang="es" href="https://miapunte.com/blog/metodo-presupuesto-simple/">
+<link rel="icon" type="image/png" href="/assets/img/miapunte-icon.png">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://miapunte.com/blog/metodo-presupuesto-simple/">
+<meta property="og:title" content="Un método de presupuesto simple que sí vas a mantener">
+<meta property="og:description" content="Categorías con montos topes, la regla 50/30/20 adaptada a LATAM, y barras de progreso que hacen visible el presupuesto día a día.">
+<meta property="og:image" content="https://miapunte.com/assets/img/miapunte-feature.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Un método de presupuesto simple que sí vas a mantener">
+<meta name="twitter:description" content="Categorías con topes, 50/30/20 adaptado a LATAM, y el presupuesto visible día a día con barras de progreso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Un método de presupuesto simple que sí vas a mantener",
+      "description": "Un método de presupuesto por categorías con montos topes, basado en la regla 50/30/20 adaptada a LATAM: por qué fallan los presupuestos y cómo hacerlo visible día a día con barras de progreso.",
+      "author": { "@type": "Organization", "name": "Mi Apunte", "url": "https://miapunte.com/" },
+      "publisher": { "@type": "Organization", "name": "Mi Apunte", "url": "https://miapunte.com/", "logo": { "@type": "ImageObject", "url": "https://miapunte.com/assets/img/miapunte-icon.png" } },
+      "datePublished": "2026-08-14",
+      "dateModified": "2026-08-14",
+      "inLanguage": "es",
+      "image": "https://miapunte.com/assets/img/miapunte-feature.png",
+      "mainEntityOfPage": "https://miapunte.com/blog/metodo-presupuesto-simple/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Mi Apunte", "item": "https://miapunte.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://miapunte.com/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "Un método de presupuesto simple", "item": "https://miapunte.com/blog/metodo-presupuesto-simple/" }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0b1523; --bg2:#0f1d30; --card:#152840; --line:#22405f;
+  --txt:#e9f2fa; --mut:#a3bacf; --dim:#7c99b6;
+  --acc:#4FC3F7; --gold:#FF8F00; --green:#00C853; --red:#FF5252;
+  --grad:linear-gradient(100deg,#4FC3F7,#00C853);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+::selection{background:#4FC3F744}
+a{color:var(--acc);text-decoration:none}
+:where(a,button,summary):focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+[id]{scroll-margin-top:84px}
+img{max-width:100%;height:auto}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:#0b1523cc;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1080px;margin:0 auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.06rem;color:var(--txt)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--acc)}
+.nav-r{display:flex;gap:18px;align-items:center}
+.nav-r a{color:var(--mut);font-size:.9rem;font-weight:600;transition:color .2s}
+.nav-r a:hover{color:var(--txt)}
+.nav-cta{background:var(--grad);color:#0b1523!important;font-weight:800;padding:8px 18px;border-radius:99px;transition:filter .2s}
+.nav-cta:hover{filter:brightness(1.12)}
+@media(max-width:820px){.nav-r a:not(.nav-cta){display:none}}
+.art{max-width:780px;margin:0 auto;padding:140px 24px 60px;position:relative}
+.crumbs{color:var(--dim);font-size:.82rem;font-weight:600;margin-bottom:22px}
+.crumbs a{color:var(--dim)}
+.crumbs a:hover{color:var(--acc)}
+.pill{display:inline-block;font-size:.75rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:99px;padding:6px 14px;background:#4FC3F722;color:var(--acc);border:1px solid #4FC3F755;margin-bottom:18px}
+h1{font-size:clamp(1.9rem,4.5vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.15;margin-bottom:14px}
+.meta{color:var(--dim);font-size:.86rem;font-weight:600;margin-bottom:34px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.meta b{color:var(--mut)}
+.art p{color:var(--mut);margin-bottom:18px;font-size:.99rem}
+.art p b,.art li b{color:var(--txt)}
+h2{font-size:clamp(1.3rem,2.8vw,1.65rem);font-weight:900;letter-spacing:-.02em;margin:40px 0 14px;color:var(--txt)}
+h3{font-size:1.05rem;font-weight:800;margin:24px 0 8px;color:var(--txt)}
+.art ul,.art ol{margin:0 0 18px 22px;color:var(--mut);font-size:.99rem}
+.art li{margin-bottom:9px}
+.tipbox{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:12px;padding:18px 22px;margin:24px 0}
+.tipbox p{margin-bottom:0;font-size:.93rem}
+.chk{list-style:none;margin:0 0 18px 0!important}
+.chk li{padding:6px 0 6px 30px;position:relative;margin-bottom:2px}
+.chk li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:900}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:13px;font-weight:800;font-size:.97rem;transition:transform .15s,box-shadow .2s,border-color .2s;color:#0b1523}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--grad);box-shadow:0 10px 30px #4FC3F733}
+.btn-p:hover{box-shadow:0 14px 36px #4FC3F74d}
+.btn-o{border:1px solid var(--line);color:var(--txt);background:var(--card)}
+.btn-o:hover{border-color:#4FC3F766}
+.cta-btns{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.cta-box{background:linear-gradient(160deg,#152840,#0f1d30);border:1px solid var(--line);border-radius:20px;padding:36px 32px;text-align:center;margin:48px 0 20px;box-shadow:0 24px 60px #00000040}
+.cta-box h2{margin-top:0}
+.cta-box p{max-width:52ch;margin:0 auto 24px}
+.cta-box .note{font-size:.82rem;color:var(--dim);margin:16px auto 0}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--dim);font-size:.85rem}
+.foot-in{max-width:1080px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-in a{color:var(--mut);transition:color .2s}
+.foot-in a:hover{color:var(--txt)}
+.apk-mini{font-size:.72rem;opacity:.45}
+.apk-mini:hover{opacity:.9}
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="nav-in">
+    <a class="brand" href="/"><img src="/assets/img/miapunte-icon.png" alt="" width="30" height="30">Mi <span>Apunte</span></a>
+    <div class="nav-r">
+      <a href="/">Inicio</a>
+      <a href="/blog/">Blog</a>
+      <a href="/soporte/">Soporte</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.miapunte.app" target="_blank" rel="noopener">Descargar</a>
+    </div>
+  </div>
+</nav>
+
+<article class="art">
+  <p class="crumbs"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › Un método de presupuesto simple</p>
+  <span class="pill">💵 Finanzas personales</span>
+  <h1>Un método de presupuesto simple que sí vas a mantener</h1>
+  <p class="meta">Por <b>Mi Apunte</b> · 14 de agosto de 2026 · 8 min de lectura</p>
+
+  <p>Casi todo el mundo ha armado un presupuesto alguna vez. Casi nadie lo mantiene más de un mes. Y el problema rara vez son las matemáticas — sumar y restar sabemos todos. El problema es que la mayoría de los presupuestos están diseñados para verse bien el día que se crean, no para sobrevivir un martes cualquiera con poco tiempo y cero ganas. Este artículo propone lo contrario: un método por categorías con montos topes, tan simple que aburre — y por eso mismo, uno que sí se sostiene.</p>
+
+  <h2>Por qué fallan los presupuestos</h2>
+  <p>Antes de armar el tuyo, vale la pena saber de qué se mueren los demás:</p>
+  <ul>
+    <li><b>Demasiado detalle.</b> Un presupuesto con veinte categorías ("café", "café con amigos", "café de oficina"…) exige veinte decisiones por gasto. A la semana dos, nadie decide veinte veces al día.</li>
+    <li><b>Topes de fantasía.</b> Presupuestar en comida la mitad de lo que realmente gastas no es disciplina, es autoengaño. El primer mes que "fallas" contra un tope irreal, abandonas todo el sistema.</li>
+    <li><b>El presupuesto vive en otro lado.</b> Si los números están en una hoja de cálculo que abres (con suerte) a fin de mes, el presupuesto no existe en el momento en que decides gastar. Lo que no ves, no te frena.</li>
+    <li><b>Mentalidad de todo o nada.</b> Te pasaste en una categoría la segunda semana y sientes que el mes "ya se dañó". No: pasarse en una categoría es información, no fracaso.</li>
+  </ul>
+  <p>Un método que sobrevive tiene que atacar esos cuatro frentes: pocas categorías, topes honestos, visibilidad diaria y tolerancia al error.</p>
+
+  <h2>La referencia: 50/30/20, adaptada a nuestra realidad</h2>
+  <p>La regla 50/30/20 es un buen punto de partida: destina alrededor del <b>50% de tus ingresos a necesidades</b> (casa, comida, transporte, servicios), el <b>30% a gustos</b> (salidas, delivery, suscripciones) y el <b>20% a ahorro o deudas</b>.</p>
+  <p>Ahora, la regla nació en otro contexto, y en América Latina hay que ajustarla sin culpa:</p>
+  <ul>
+    <li><b>Si el ingreso es variable</b> — freelance, ventas, propinas, chiripeo — presupuesta sobre tu mes bajo típico, no sobre el mejor mes del año. Lo que entre de más va directo al 20%.</li>
+    <li><b>La ayuda familiar es una categoría real.</b> Lo que mandas a casa o aportas a los padres no es "gusto" ni encaja en el 50% clásico: dale su categoría propia con su tope, como el gasto fijo que es.</li>
+    <li><b>Los porcentajes son brújula, no ley.</b> En muchas ciudades el alquiler solo ya se come más del 50%. Si tu realidad hoy es 70/20/10, ese es tu punto de partida — el objetivo es que los números se muevan en la dirección correcta mes a mes.</li>
+    <li><b>El efectivo también cuenta.</b> Buena parte de nuestros gastos no pasa por ningún banco. Un método que solo ve la tarjeta está viendo la mitad de la película.</li>
+  </ul>
+
+  <h2>El método: categorías con montos topes</h2>
+  <h3>1. Elige de cinco a ocho categorías</h3>
+  <p>Las tres del 50/30/20 son el esqueleto; ábrelas apenas lo necesario: comida, casa y servicios, transporte, salud, ocio, ayuda familiar, y una o dos tuyas. Si dudas dónde va un gasto por más de cinco segundos, te sobran categorías.</p>
+  <h3>2. Ponle un monto tope mensual a cada una</h3>
+  <p>El primer mes, no adivines: registra todo sin límites y deja que tus números hablen. Del segundo mes en adelante, el tope de cada categoría sale de tu historial real, recortado apenas un poco en las categorías que quieres bajar. Un tope que puedes cumplir el 90% de los meses vale más que uno heroico que revientas la primera semana.</p>
+  <h3>3. Registra cada gasto contra su categoría</h3>
+  <p>El mismo día, idealmente en el momento. Aquí es donde la fricción mata a los métodos manuales — y donde una buena herramienta hace la diferencia, como vemos abajo.</p>
+  <h3>4. Mira las barras, no el saldo del banco</h3>
+  <p>El saldo del banco te dice cuánto tienes; no te dice si puedes gastarlo. La pregunta correcta antes de un gasto es "¿cómo va la barra de esa categoría?" — y para responderla en dos segundos, el presupuesto tiene que estar visible en el teléfono, no en una hoja de cálculo.</p>
+
+  <div class="tipbox">
+    <p><b>Si te pasas en una categoría:</b> no reinicies nada. Anota igual, deja que la barra se pase de largo, y usa ese dato al mes siguiente: o el tope estaba irreal, o esa categoría necesita una decisión. Los presupuestos no se abandonan por pasarse — se abandonan por dejar de anotar.</p>
+  </div>
+
+  <h2>Hazlo visible: las barras de progreso día a día</h2>
+  <p>Este método es exactamente el que implementa <a href="/presupuesto/">Mi Apunte</a>: le asignas un presupuesto mensual a cada categoría y la app te muestra una <b>barra de progreso</b> con lo que llevas gastado. De un vistazo ves dónde vas bien y dónde te estás acercando al tope — sin abrir hojas de cálculo ni hacer cuentas. Esa visibilidad diaria es la diferencia entre un presupuesto decorativo y uno que de verdad frena gastos.</p>
+  <p>Y el punto donde los métodos manuales mueren — registrar cada gasto — la app lo ataca de frente:</p>
+  <ul class="chk">
+    <li><b>Foto al recibo y listo:</b> la app lee el comercio, el monto total y la fecha, y llena el gasto por ti. El reconocimiento de texto ocurre dentro del teléfono, sin internet.</li>
+    <li><b>Los gastos de tarjeta, por lote:</b> importas el estado de cuenta que te da tu banco (CSV o PDF), eliges qué movimientos entran y los asignas a sus categorías. El archivo se lee dentro de tu teléfono y puedes deshacer la importación completa.</li>
+    <li><b>Reportes con gráficos de los últimos 6 meses,</b> para ver si los porcentajes se están moviendo hacia donde quieres.</li>
+  </ul>
+  <p>Todo funciona <b>100% sin conexión</b> y sin ceder nada a cambio: <a href="/presupuesto/">la app de presupuesto</a> es gratis, sin cuenta, sin anuncios y sin rastreadores. Tus ingresos, tus topes y tus gastos viven en tu teléfono — no hay servidores donde mirarlos ni terceros con quienes compartirlos. Cuando quieras, exportas un respaldo completo y lo guardas donde tú decidas.</p>
+
+  <h2>Tu primer mes, paso a paso</h2>
+  <ol>
+    <li><b>Semana 1:</b> crea tus categorías (cinco a ocho) y registra todo sin topes. Foto a cada recibo.</li>
+    <li><b>Semana 4:</b> importa el estado de cuenta para cuadrar lo de la tarjeta.</li>
+    <li><b>Día 1 del mes 2:</b> con tus números reales enfrente, ponle su monto tope a cada categoría, con el 50/30/20 como brújula.</li>
+    <li><b>Cada semana:</b> una mirada a las barras, una decisión. Nada más.</li>
+  </ol>
+  <p>En dos meses no vas a tener el presupuesto perfecto — vas a tener algo mejor: uno que sigue vivo.</p>
+
+  <div class="cta-box">
+    <h2>Tu presupuesto, visible todos los días.</h2>
+    <p>Topes por categoría con barras de progreso, foto al recibo para registrar gastos, y tu estado de cuenta importado en el teléfono — gratis, sin cuenta y sin internet.</p>
+    <div class="cta-btns">
+      <a class="btn btn-p" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dblog-metodo-presupuesto-simple" target="_blank" rel="noopener">▶ Descargar en Google Play</a>
+      <a class="btn btn-o" href="https://miapunte.com/presupuesto/">Conoce más</a>
+    </div>
+    <p class="note">Android 8.0 o superior · <a href="/privacidad/">Política de privacidad</a></p>
+  </div>
+</article>
+
+<footer>
+  <div class="foot-in">
+    <span>Mi Apunte © <span id="y"></span> · Una app de <a href="https://sgermosen.com/">Starling Germosen</a></span>
+    <span>
+      <a href="/">Inicio</a> ·
+      <a href="/blog/">Blog</a> ·
+      <a href="/privacidad/">Privacidad</a> ·
+      <a href="/soporte/">Soporte</a> ·
+      <a class="apk-mini" href="https://github.com/sgermosen/sgermosen.github.io/releases/latest/download/MiApunte.apk" title="APK directo, firmado con la misma clave que la versión de Play">apk</a>
+    </span>
+  </div>
+</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

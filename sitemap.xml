@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <!-- Home (es/en/fr) -->
+  <url>
+    <loc>https://miapunte.com/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/en/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/fr/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/"/>
+  </url>
+
+  <!-- Privacidad (es/en/fr) -->
+  <url>
+    <loc>https://miapunte.com/privacidad/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/en/privacy/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/fr/confidentialite/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/privacidad/"/>
+  </url>
+
+  <!-- Soporte (es/en/fr) -->
+  <url>
+    <loc>https://miapunte.com/soporte/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/soporte/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/en/support/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/soporte/"/>
+  </url>
+  <url>
+    <loc>https://miapunte.com/fr/assistance/</loc>
+    <lastmod>2026-08-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://miapunte.com/soporte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miapunte.com/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://miapunte.com/fr/assistance/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://miapunte.com/soporte/"/>
+  </url>
+
+  <!-- Descargar -->
+  <url>
+    <loc>https://miapunte.com/descargar/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+
+  <!-- Landings (es) -->
+  <url>
+    <loc>https://miapunte.com/apuntes/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/gastos/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/facturas/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/imagenes/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/dictado/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/plantillas/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/finanzas-personales/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/recordatorios/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/checklist/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/diario/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/recetas/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/reuniones/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/sin-anuncios/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/sin-internet/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/presupuesto/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/cotizaciones/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/negocios/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/emprendedores/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/predicadores/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/profesores/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/universitarios/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/escritores/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+
+  <!-- Blog -->
+  <url>
+    <loc>https://miapunte.com/blog/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/apps-de-notas-sin-anuncios/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/gastos-sin-internet/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/convierte-apuntes-en-imagenes/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/material-de-clase-en-imagenes/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/como-tomar-apuntes-bonitos/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/organiza-tus-recetas/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/como-hacer-facturas-pdf-gratis/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/metodo-presupuesto-simple/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/notas-por-voz/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+  <url>
+    <loc>https://miapunte.com/blog/sermon-en-imagenes/</loc>
+    <lastmod>2026-08-14</lastmod>
+  </url>
+
+</urlset>

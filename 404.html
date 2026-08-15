@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada — Mi Apunte</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/img/miapunte-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b1523; --bg2:#0f1d30; --card:#152840; --line:#22405f;
+  --txt:#e9f2fa; --mut:#a3bacf; --dim:#7c99b6;
+  --acc:#4FC3F7; --gold:#FF8F00; --green:#00C853; --red:#FF5252;
+  --grad:linear-gradient(100deg,#4FC3F7,#00C853);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--txt);font-family:'Inter',system-ui,sans-serif;line-height:1.65;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+a{color:var(--acc);text-decoration:none}
+.box{text-align:center;max-width:520px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:900;font-size:1.06rem;color:var(--txt);margin-bottom:32px}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand span{color:var(--acc)}
+.code{font-size:clamp(3rem,10vw,4.5rem);font-weight:900;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1}
+h1{font-size:clamp(1.3rem,3.4vw,1.7rem);font-weight:900;letter-spacing:-.025em;margin:14px 0 10px}
+p{color:var(--mut);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 26px;border-radius:13px;font-weight:800;font-size:.97rem;background:var(--grad);color:#0b1523;box-shadow:0 10px 30px #4FC3F733;transition:transform .15s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px #4FC3F74d}
+</style>
+</head>
+<body>
+<div class="box">
+  <a class="brand" href="/"><img src="/assets/img/miapunte-icon.png" alt="">Mi <span>Apunte</span></a>
+  <div class="code">404</div>
+  <h1>Página no encontrada</h1>
+  <p>La página que buscas no existe o cambió de dirección.</p>
+  <a class="btn" href="/">← Volver al inicio</a>
+</div>
+</body>
+</html>
