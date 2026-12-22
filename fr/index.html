@@ -70,7 +70,7 @@
       "featureList": "Huit types de notes avec enregistrement automatique, listes à cocher d'un toucher, recettes avec ingrédients et étapes, comptes rendus de réunion avec participants, scan des reçus avec reconnaissance de texte sur l'appareil, import du relevé bancaire (CSV ou PDF) avec annulation, revenus et dépenses, budget par catégorie, rapports sur les six derniers mois, factures et devis en PDF avec taxes et statut, notes réparties en plusieurs images à partager, export PDF, modèles, rappels récurrents avec report, calendrier du mois, dictée vocale, mot de passe par note, verrouillage de l'app par code PIN ou empreinte, dossiers, thèmes et sous-thèmes, étiquettes, favoris et notes épinglées, sauvegarde automatique quotidienne, marqueur de dominos, guide intégré, 3 langues, mode clair et sombre, fonctionne sans internet, sans publicité ni analytique",
       "screenshot": [
         "https://miapunte.com/assets/img/home/notes-list-fr.png",
-        "https://miapunte.com/assets/img/home/dashboard.png",
+        "https://miapunte.com/assets/img/home/dashboard-fr.png",
         "https://miapunte.com/assets/img/home/receipt-scan.png",
         "https://miapunte.com/assets/img/home/note-to-images.png",
         "https://miapunte.com/assets/img/home/calendar.png"
@@ -168,7 +168,7 @@
 }
 </script>
 </head>
-<body>
+<body class="v3">
 
 <header class="nav">
   <div class="wrap">
@@ -188,18 +188,21 @@
 </header>
 
 <main>
-  <section class="hero2">
+  <section class="hero3">
     <div class="wrap">
-      <div class="hero2-text">
+      <div class="hero3-text">
         <h1>Notez-le avant de l’oublier</h1>
-        <p class="lede">La liste de courses, ce qu’a dit le prof, la recette de votre mère, l’idée qui vous est venue dans le bus. Chaque chose dans sa note, et tout dans votre téléphone.</p>
+        <p class="lede">La liste de courses, le cours de mardi, la recette de votre mère et ce que vous avez dépensé aujourd’hui. Chaque chose dans sa note, et les comptes du mois dans la même app.</p>
         <div class="cta-row">
           <a class="badge-link" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dhome-fr" target="_blank" rel="noopener"><img src="/assets/img/home/google-play-badge-fr.png" alt="Disponible sur Google Play" width="565" height="168"></a>
           <a class="link-quiet" href="#notes">Voir à quoi ça ressemble</a>
         </div>
         <p class="fine">Gratuite, sans publicité et sans inscription. Fonctionne sans internet, sur Android 8 ou plus récent.</p>
       </div>
-      <div class="hero2-phone"><img src="/assets/img/home/notes-list-fr.png" alt="Liste de notes dans Mi Apunte : la liste de courses avec des cases, un cours de comptabilité, une recette, une réunion de parents et un journal protégé par mot de passe" width="780" height="1484" fetchpriority="high" decoding="async"></div>
+      <div class="duo">
+        <img class="duo-front" src="/assets/img/home/notes-list-fr.png" alt="Liste de notes dans Mi Apunte : la liste de courses avec des cases, un cours de comptabilité, une recette, une réunion de parents et un journal protégé par mot de passe" width="780" height="1484" fetchpriority="high" decoding="async">
+        <img class="duo-back" src="/assets/img/home/dashboard-fr.png" alt="L’accueil de Mi Apunte : les notes, les revenus et les dépenses du mois et les rappels du jour" width="780" height="1484" decoding="async">
+      </div>
     </div>
   </section>
 
@@ -207,7 +210,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>Une note pour chaque chose</h2>
-        <p>On n’écrit pas tout de la même façon. Une liste se coche, une recette a des ingrédients et des étapes, une réunion a des participants et des décisions. C’est pour ça que, dans Mi Apunte, chaque note a sa forme.</p>
+        <p>Une liste se coche, une recette a des ingrédients et des étapes, une réunion a des participants et des décisions. C’est pour ça que, dans Mi Apunte, chaque note a sa forme, et toutes s’enregistrent seules pendant que vous écrivez.</p>
       </div>
 
       <div class="kind-grid">
@@ -221,9 +224,10 @@
               <li>Bananes plantain (4)</li>
               <li>Fromage</li>
               <li>Café</li>
+              <li>Pain</li>
             </ul>
           </div>
-          <figcaption>Des cases qui se cochent d’un geste. Pour les courses, la valise du voyage ou les choses à faire de la semaine.</figcaption>
+          <figcaption>Des cases qui se cochent d’un geste.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -235,7 +239,7 @@
             <p class="pnote-sec">L’exemple du prof</p>
             <p>Une voiture de 9 000 € qui en vaut 3 000 au bout de 5 ans perd 1 200 € par an.</p>
           </div>
-          <figcaption>La note se divise en sections, chacune avec son titre. Pour les cours, les révisions ou tout ce qui est long.</figcaption>
+          <figcaption>Des sections avec leur titre, pour les cours ou les révisions.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -244,15 +248,14 @@
             <h3>Le cake à la banane de maman</h3>
             <p class="pnote-meta">8 parts · 1 h 15</p>
             <p class="pnote-sec">Ingrédients</p>
-            <p>3 bananes bien mûres, 250 g de farine, 100 g de sucre, 1 œuf, du beurre et de la cannelle.</p>
+            <p>Des bananes bien mûres, de la farine, du sucre, un œuf, du beurre et de la cannelle.</p>
             <p class="pnote-sec">Étapes</p>
             <ol>
               <li>Écraser les bananes avec le beurre.</li>
-              <li>Ajouter l’œuf, le sucre et la farine.</li>
-              <li>Cuire une heure à 180 °C.</li>
+              <li>Ajouter le reste et cuire une heure.</li>
             </ol>
           </div>
-          <figcaption>Les ingrédients d’un côté et les étapes numérotées de l’autre, avec les parts et le temps.</figcaption>
+          <figcaption>Les ingrédients d’un côté et les étapes numérotées de l’autre.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -267,22 +270,21 @@
               <li>Goûter et eau pour la sortie</li>
             </ul>
           </div>
-          <figcaption>Qui était là, de quoi on a parlé et ce qui a été décidé, avec des cases pour cocher ce qui est fait.</figcaption>
+          <figcaption>Qui était là, de quoi on a parlé et ce qui a été décidé.</figcaption>
         </figure>
 
         <figure class="kind">
           <div class="pnote" style="--rail:#3E9C98">
             <span class="pnote-type">Idée</span>
             <h3>Gâteaux sur commande</h3>
-            <p>Vendre des gâteaux le week-end, avec les commandes par WhatsApp.</p>
+            <p>Les vendre le week-end, avec les commandes par WhatsApp.</p>
             <p class="pnote-sec">Prochaines étapes</p>
             <ul class="pnote-check">
               <li>Calculer le coût d’un gâteau</li>
               <li>Photos des trois plus réussis</li>
-              <li>Demander le four à Rosa</li>
             </ul>
           </div>
-          <figcaption>Ce qui vous est venu à l’esprit et, juste en dessous, les prochaines étapes, pour que ça ne reste pas une idée.</figcaption>
+          <figcaption>L’idée et, juste en dessous, les prochaines étapes.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -290,12 +292,69 @@
             <span class="pnote-type">Journal</span>
             <h3>Jeudi 14</h3>
             <p class="pnote-lock"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Cette note a un mot de passe</p>
+            <p class="pnote-meta">Jeudi 14 décembre · 22 h 40</p>
           </div>
-          <figcaption>Du texte libre et votre humeur du jour. Avec un mot de passe, si c’est pour vous seul.</figcaption>
+          <figcaption>Comment s’est passée votre journée. Avec un mot de passe, si c’est pour vous seul.</figcaption>
         </figure>
       </div>
+      <p class="kinds-foot">Et pour ce qui n’a pas besoin de format, des notes simples et rapides : un titre, le texte, c’est tout.</p>
+    </div>
+  </section>
 
-      <p class="kinds-foot">Et pour ce qui n’a pas besoin de format, des notes simples et rapides : un titre, le texte, c’est tout. Chaque note s’enregistre toute seule pendant que vous écrivez.</p>
+  <section class="money3" id="argent">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Et vous savez où passe votre argent</h2>
+        <p>Dans l’onglet Argent, vous suivez ce qui rentre et ce qui sort, sans tableur et sans connecter votre banque.</p>
+      </div>
+      <div class="money3-grid">
+        <div class="board" aria-hidden="true">
+          <div class="mcard">
+            <div class="mcard-top"><span class="lbl">décembre 2026</span></div>
+            <div class="sum">
+              <div><b class="in">4 800 €</b><span>Revenus</span></div>
+              <div><b class="out">2 115 €</b><span>Dépenses</span></div>
+              <div><b>2 685 €</b><span>Solde</span></div>
+            </div>
+          </div>
+          <div class="mcard">
+            <span class="lbl">Petites dépenses</span>
+            <p class="big">9 petits achats font 96 €</p>
+            <p class="sub">Surtout : Alimentation, 78 € en 8 achats</p>
+          </div>
+          <div class="mcard">
+            <div class="mcard-top"><span class="lbl">Vérifier les catégories</span><span class="lbl">12 sur 27</span></div>
+            <div class="mrow"><div><b>Épicerie du coin</b><span>Alimentation · 18 déc.</span></div><b class="out">-32,00 €</b></div>
+            <div class="swipe"><span>← Changer de catégorie</span><span>Accepter →</span></div>
+          </div>
+          <div class="mcard quote">
+            <div class="mcard-top"><span class="lbl">Devis n° 0012</span><span class="lbl">Pâtisserie Rosa</span></div>
+            <div class="mrow"><span>Gâteau d’un kilo × 3</span><span>150,00 €</span></div>
+            <div class="mrow total"><b>Total</b><b>150,00 €</b></div>
+            <span class="stamp">DEVIS</span>
+            <svg class="sign" viewBox="0 0 120 34" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24c8-14 14-18 16-12s-6 14-2 12 10-16 14-12-2 10 2 9 8-12 12-10 0 8 4 8 10-10 14-8 4 6 10 4 14-6 18-6"/></svg>
+          </div>
+        </div>
+        <div class="mlist">
+          <div>
+            <h3>Une dépense notée en quelques secondes</h3>
+            <p>Le montant et la catégorie, c’est tout. Ou vous prenez le reçu en photo et l’app remplit le commerce, le total et la date.</p>
+          </div>
+          <div>
+            <h3>Vous importez votre relevé bancaire</h3>
+            <p>Vous choisissez le CSV ou le PDF de la banque et vous passez chaque opération d’un glissement : à droite vous l’acceptez, à gauche vous changez sa catégorie. L’app apprend de vos corrections, et l’import peut être annulé.</p>
+          </div>
+          <div>
+            <h3>Vous voyez le mois d’un coup d’œil</h3>
+            <p>Revenus, dépenses, budget par catégorie et petites dépenses, ces petits achats qui, mis bout à bout, coûtent plus qu’on ne le croit. Le mois se partage en image, avec les montants masqués si vous voulez.</p>
+          </div>
+          <div>
+            <h3>Devis et factures depuis le téléphone</h3>
+            <p>En PDF, avec votre signature et le tampon DEVIS ou PAYÉE. Ce sont des documents simples pour votre client, pas des documents fiscaux.</p>
+          </div>
+          <p class="detail">Le reçu et le relevé sont lus dans le téléphone. L’app ne se connecte pas à votre banque.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -303,8 +362,8 @@
     <div class="wrap">
       <div class="order-text">
         <h2>Rangez-les comme vous pensez</h2>
-        <p>Des dossiers, des thèmes et des sous-thèmes, comme les cahiers de l’école. Un dossier pour la fac, un thème par matière et un sous-thème par chapitre. Ou un dossier pour l’église avec le plan de chaque prédication du dimanche.</p>
-        <p>Si vous ne voulez rien ranger, la recherche les retrouve quand même. Ce que vous utilisez tous les jours, vous le mettez en favori ou vous l’épinglez en haut.</p>
+        <p>Des dossiers, des thèmes et des sous-thèmes, comme les cahiers de l’école : un dossier pour la fac, un thème par matière et un sous-thème par chapitre.</p>
+        <p>Si vous ne voulez rien ranger, la recherche les retrouve quand même. Et un dossier entier s’envoie à quelqu’un d’autre en un seul fichier, avec ses photos et ses PDF.</p>
       </div>
       <div class="tree" aria-label="Exemple de dossiers, thèmes et sous-thèmes">
         <ul>
@@ -327,44 +386,35 @@
     </div>
   </section>
 
-  <section class="features" id="fonctions">
+  <section class="features3" id="fonctions">
     <div class="wrap">
       <div class="section-head">
         <h2>Et ce que vous en faites</h2>
       </div>
-      <div class="rows">
-        <article class="row">
-          <div class="row-text">
+      <div class="feat2">
+        <article class="fcard">
+          <div>
             <h3>Une longue note devient des images</h3>
-            <p>Le plan de la prédication, une méditation ou vos fiches de révision. L’app la répartit en plusieurs images avec un texte bien lisible. Vous choisissez le format et le fond, et vous les envoyez toutes ensemble et dans l’ordre sur WhatsApp ou en story.</p>
+            <p>Le plan de la prédication ou vos fiches de révision, répartis en plusieurs images avec un texte bien lisible, à envoyer dans l’ordre sur WhatsApp ou en story.</p>
           </div>
-          <div class="row-phone"><img src="/assets/img/home/note-to-images.png" alt="Une note répartie en trois images, avec le format Story choisi" width="780" height="1484" loading="lazy" decoding="async"></div>
+          <img src="/assets/img/home/note-to-images.png" alt="Une note répartie en trois images, avec le format Story choisi" width="780" height="1484" loading="lazy" decoding="async">
         </article>
-        <article class="row">
-          <div class="row-text">
+        <article class="fcard">
+          <div>
             <h3>Ce qui a une date, avec un rappel</h3>
-            <p>Le rendez-vous chez le médecin, la facture d’électricité, l’anniversaire de votre sœur. Les rappels sonnent même après un redémarrage du téléphone, se répètent chaque jour, chaque semaine ou chaque mois, et se reportent d’un geste.</p>
+            <p>Le rendez-vous chez le médecin, la facture d’électricité, l’anniversaire de votre sœur. Les rappels sonnent même après un redémarrage du téléphone, se répètent et se reportent d’un geste.</p>
           </div>
-          <div class="row-phone"><img src="/assets/img/home/calendar.png" alt="Calendrier du mois avec les rappels de chaque jour" width="780" height="1484" loading="lazy" decoding="async"></div>
+          <img src="/assets/img/home/calendar.png" alt="Calendrier du mois avec les rappels de chaque jour" width="780" height="1484" loading="lazy" decoding="async">
         </article>
       </div>
-      <ul class="also">
-        <li>Pas envie de taper ? Dictez. L’app utilise la reconnaissance vocale de votre téléphone.</li>
-        <li>Des modèles pour ce que vous écrivez toujours de la même façon, comme le compte rendu de chaque semaine.</li>
-        <li>Chaque note s’exporte en PDF ou se partage en texte.</li>
-        <li>Une copie est enregistrée chaque jour dans Documents/MiApunte, au cas où vous changeriez de téléphone.</li>
+      <ul class="also3">
+        <li><b>Dictée</b><span>Pas envie de taper ? Dictez avec la reconnaissance vocale du téléphone.</span></li>
+        <li><b>PDF joint</b><span>Joignez un PDF et l’app vous propose un extrait fait de ses propres phrases.</span></li>
+        <li><b>Modèles</b><span>Pour ce que vous écrivez toujours de la même façon, comme le compte rendu de la semaine.</span></li>
+        <li><b>PDF et texte</b><span>Chaque note s’exporte en PDF ou se partage en texte.</span></li>
+        <li><b>Sauvegarde quotidienne</b><span>Une copie dans Documents/MiApunte, au cas où vous changeriez de téléphone.</span></li>
+        <li><b>Domino</b><span>Un marqueur pour la partie, avec le score de chaque manche.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="money" id="argent">
-    <div class="wrap">
-      <div class="money-text">
-        <h2>Et si vous voulez, vos comptes aussi</h2>
-        <p>Dans l’onglet Argent, vous notez ce que vous dépensez et ce qui rentre. Prenez un reçu en photo et l’app remplit la dépense avec le commerce, le total et la date. Vous pouvez aussi importer votre relevé bancaire, fixer un budget par catégorie et faire des factures et des devis en PDF.</p>
-        <p class="detail">Le reçu et le relevé sont lus dans le téléphone. L’app ne se connecte pas à votre banque.</p>
-      </div>
-      <div class="money-phone"><img src="/assets/img/home/receipt-scan.png" alt="Une dépense remplie à partir de la photo d’un reçu" width="780" height="1484" loading="lazy" decoding="async"></div>
     </div>
   </section>
 

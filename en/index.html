@@ -70,7 +70,7 @@
       "featureList": "Eight note types with auto-save, checklists ticked off with a tap, recipes with ingredients and steps, meeting minutes with attendees, receipt scanning with on-device text recognition, bank statement import (CSV or PDF) with undo, income and expenses, budgets by category, six-month reports, PDF invoices and quotes with taxes and status, notes split into several shareable images, PDF export, templates, repeating reminders with snooze, monthly calendar, voice dictation, per-note password, app lock with PIN or fingerprint, folders, topics and subtopics, tags, favorites and pinned notes, daily automatic backup, dominoes scorekeeper, built-in guide, 3 languages, light and dark mode, works offline, no ads and no analytics",
       "screenshot": [
         "https://miapunte.com/assets/img/home/notes-list-en.png",
-        "https://miapunte.com/assets/img/home/dashboard.png",
+        "https://miapunte.com/assets/img/home/dashboard-en.png",
         "https://miapunte.com/assets/img/home/receipt-scan.png",
         "https://miapunte.com/assets/img/home/note-to-images.png",
         "https://miapunte.com/assets/img/home/calendar.png"
@@ -168,7 +168,7 @@
 }
 </script>
 </head>
-<body>
+<body class="v3">
 
 <header class="nav">
   <div class="wrap">
@@ -188,18 +188,21 @@
 </header>
 
 <main>
-  <section class="hero2">
+  <section class="hero3">
     <div class="wrap">
-      <div class="hero2-text">
+      <div class="hero3-text">
         <h1>Write it down before you forget</h1>
-        <p class="lede">The shopping list, what the teacher said, your mom's recipe, the idea that came to you on the bus. Each thing in its own note, all on your phone.</p>
+        <p class="lede">The shopping list, Tuesday's class, your mom's recipe and what you spent today. Each thing in its own note, and the month's money in the same app.</p>
         <div class="cta-row">
           <a class="badge-link" href="https://play.google.com/store/apps/details?id=com.miapunte.app&amp;referrer=utm_source%3Dmiapunte.com%26utm_medium%3Dweb%26utm_campaign%3Dhome-en" target="_blank" rel="noopener"><img src="/assets/img/home/google-play-badge-en.png" alt="Get it on Google Play" width="565" height="168"></a>
           <a class="link-quiet" href="#notes">See what it looks like</a>
         </div>
         <p class="fine">Free, no ads and no sign-up. Works offline on Android 8 or later.</p>
       </div>
-      <div class="hero2-phone"><img src="/assets/img/home/notes-list-en.png" alt="Notes list in Mi Apunte: a grocery checklist, an Accounting class, a recipe, a parents' meeting and a password-protected diary" width="780" height="1484" fetchpriority="high" decoding="async"></div>
+      <div class="duo">
+        <img class="duo-front" src="/assets/img/home/notes-list-en.png" alt="Notes list in Mi Apunte: a grocery checklist, an Accounting class, a recipe, a parents' meeting and a password-protected diary" width="780" height="1484" fetchpriority="high" decoding="async">
+        <img class="duo-back" src="/assets/img/home/dashboard-en.png" alt="Mi Apunte's home screen: your notes, the month's income and expenses and today's reminders" width="780" height="1484" decoding="async">
+      </div>
     </div>
   </section>
 
@@ -207,7 +210,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2>A note for every kind of thing</h2>
-        <p>Not everything is written the same way. A list gets ticked off, a recipe has ingredients and steps, a meeting has people and decisions. So in Mi Apunte every note has its own shape.</p>
+        <p>A list gets ticked off, a recipe has ingredients and steps, a meeting has people and decisions. So in Mi Apunte every note has its own shape, and they all save themselves as you type.</p>
       </div>
 
       <div class="kind-grid">
@@ -221,9 +224,10 @@
               <li>Plantains (4)</li>
               <li>Cheese</li>
               <li>Coffee</li>
+              <li>Bread</li>
             </ul>
           </div>
-          <figcaption>Boxes you tick with one tap. For groceries, packing for a trip or this week's to-dos.</figcaption>
+          <figcaption>Boxes you tick with one tap.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -235,7 +239,7 @@
             <p class="pnote-sec">The teacher's example</p>
             <p>A $9,000 car that's worth $3,000 after 5 years loses $1,200 a year.</p>
           </div>
-          <figcaption>The note is split into sections with their own headings. For class, studying or anything long.</figcaption>
+          <figcaption>Sections with their own headings, for class or studying.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -244,15 +248,14 @@
             <h3>Mom's banana bread</h3>
             <p class="pnote-meta">8 servings · 1 hour 15 min</p>
             <p class="pnote-sec">Ingredients</p>
-            <p>3 ripe bananas, 2 cups of flour, ½ cup of sugar, 1 egg, butter and cinnamon.</p>
+            <p>Ripe bananas, flour, sugar, an egg, butter and cinnamon.</p>
             <p class="pnote-sec">Steps</p>
             <ol>
               <li>Mash the bananas with the butter.</li>
-              <li>Add the egg, the sugar and the flour.</li>
-              <li>Bake for an hour at 350 °F.</li>
+              <li>Mix in the rest and bake for an hour.</li>
             </ol>
           </div>
-          <figcaption>Ingredients on one side and numbered steps on the other, with servings and time.</figcaption>
+          <figcaption>Ingredients on one side and numbered steps on the other.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -267,22 +270,21 @@
               <li>Snack and water for the trip</li>
             </ul>
           </div>
-          <figcaption>Who came, what was discussed and what was agreed, with boxes to tick off what got done.</figcaption>
+          <figcaption>Who came, what was discussed and what was agreed.</figcaption>
         </figure>
 
         <figure class="kind">
           <div class="pnote" style="--rail:#3E9C98">
             <span class="pnote-type">Idea</span>
             <h3>Cakes to order</h3>
-            <p>Sell cakes on weekends and take the orders on WhatsApp.</p>
+            <p>Sell them on weekends and take the orders on WhatsApp.</p>
             <p class="pnote-sec">Next steps</p>
             <ul class="pnote-check">
               <li>Work out what one cake costs to make</li>
               <li>Photos of the three best ones</li>
-              <li>Ask Rosa about the oven</li>
             </ul>
           </div>
-          <figcaption>What you came up with and, underneath, the next steps, so it doesn't stay just an idea.</figcaption>
+          <figcaption>The idea and, underneath, the next steps.</figcaption>
         </figure>
 
         <figure class="kind">
@@ -290,12 +292,69 @@
             <span class="pnote-type">Diary</span>
             <h3>Thursday the 14th</h3>
             <p class="pnote-lock"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>This note has a password</p>
+            <p class="pnote-meta">Thursday, December 14 · 10:40 PM</p>
           </div>
-          <figcaption>Free writing and how you felt that day. With a password, if it's only for you.</figcaption>
+          <figcaption>How your day went. With a password, if it's only for you.</figcaption>
         </figure>
       </div>
+      <p class="kinds-foot">And for things that don't need a format, simple and quick notes: a title, the text, done.</p>
+    </div>
+  </section>
 
-      <p class="kinds-foot">And for things that don't need a format, simple and quick notes: a title, the text, done. Every note saves itself as you type.</p>
+  <section class="money3" id="money">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>And you know where your money goes</h2>
+        <p>In the Money tab you keep track of what comes in and what goes out, with no spreadsheets and without connecting your bank.</p>
+      </div>
+      <div class="money3-grid">
+        <div class="board" aria-hidden="true">
+          <div class="mcard">
+            <div class="mcard-top"><span class="lbl">December 2026</span></div>
+            <div class="sum">
+              <div><b class="in">$4,800</b><span>Income</span></div>
+              <div><b class="out">$2,115</b><span>Expenses</span></div>
+              <div><b>$2,685</b><span>Balance</span></div>
+            </div>
+          </div>
+          <div class="mcard">
+            <span class="lbl">Small purchases</span>
+            <p class="big">9 small purchases add up to $96</p>
+            <p class="sub">Most of it: Food, $78 in 8 purchases</p>
+          </div>
+          <div class="mcard">
+            <div class="mcard-top"><span class="lbl">Review categories</span><span class="lbl">12 of 27</span></div>
+            <div class="mrow"><div><b>Corner store</b><span>Food · Dec 18</span></div><b class="out">-$32.00</b></div>
+            <div class="swipe"><span>← Change category</span><span>Accept →</span></div>
+          </div>
+          <div class="mcard quote">
+            <div class="mcard-top"><span class="lbl">Quote No. 0012</span><span class="lbl">Rosa's Bakery</span></div>
+            <div class="mrow"><span>2-lb cake × 3</span><span>$150.00</span></div>
+            <div class="mrow total"><b>Total</b><b>$150.00</b></div>
+            <span class="stamp">QUOTE</span>
+            <svg class="sign" viewBox="0 0 120 34" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 24c8-14 14-18 16-12s-6 14-2 12 10-16 14-12-2 10 2 9 8-12 12-10 0 8 4 8 10-10 14-8 4 6 10 4 14-6 18-6"/></svg>
+          </div>
+        </div>
+        <div class="mlist">
+          <div>
+            <h3>Log an expense in seconds</h3>
+            <p>The amount and the category, done. Or take a photo of the receipt and the app fills in the store, the total and the date.</p>
+          </div>
+          <div>
+            <h3>Import your bank statement</h3>
+            <p>Pick the CSV or PDF from your bank and go through each transaction with a swipe: right to accept it, left to change its category. The app learns from what you correct, and the import can be undone.</p>
+          </div>
+          <div>
+            <h3>See the month at a glance</h3>
+            <p>Income, expenses, a budget for each category and your small purchases, the little ones that add up to more than you think. You can share the month as an image, with the amounts hidden if you like.</p>
+          </div>
+          <div>
+            <h3>Quotes and invoices from your phone</h3>
+            <p>As PDFs, with your signature and a QUOTE or PAID stamp. They're simple documents for your customer, not tax receipts.</p>
+          </div>
+          <p class="detail">Receipts and bank statements are read on the phone itself. The app doesn't connect to your bank.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -303,8 +362,8 @@
     <div class="wrap">
       <div class="order-text">
         <h2>Organize them the way you think</h2>
-        <p>Folders, themes and sub-themes, like school notebooks. A folder for college, a theme for each subject and a sub-theme for each unit. Or a folder for church with every Sunday's sermon outline.</p>
-        <p>If you'd rather not organize anything, search finds them anyway. What you use every day you can mark as a favorite or pin to the top.</p>
+        <p>Folders, themes and sub-themes, like school notebooks: a folder for college, a theme for each subject and a sub-theme for each unit.</p>
+        <p>If you'd rather not organize anything, search finds them anyway. And you can send a whole folder to someone else in a single file, with its photos and PDFs.</p>
       </div>
       <div class="tree" aria-label="Example of folders, themes and sub-themes">
         <ul>
@@ -327,44 +386,35 @@
     </div>
   </section>
 
-  <section class="features" id="features">
+  <section class="features3" id="features">
     <div class="wrap">
       <div class="section-head">
         <h2>And what you can do with them</h2>
       </div>
-      <div class="rows">
-        <article class="row">
-          <div class="row-text">
+      <div class="feat2">
+        <article class="fcard">
+          <div>
             <h3>A long note turns into images</h3>
-            <p>Sunday's sermon outline, a devotional or your notes for the exam. The app splits it into several images with the text at a good size. You pick the format and the background, and send them all together and in order on WhatsApp or to your stories.</p>
+            <p>Sunday's sermon outline or your notes for the exam, split into several images with the text at a good size, to send in order on WhatsApp or to your stories.</p>
           </div>
-          <div class="row-phone"><img src="/assets/img/home/note-to-images.png" alt="A note split into three images, with the Story format selected" width="780" height="1484" loading="lazy" decoding="async"></div>
+          <img src="/assets/img/home/note-to-images.png" alt="A note split into three images, with the Story format selected" width="780" height="1484" loading="lazy" decoding="async">
         </article>
-        <article class="row">
-          <div class="row-text">
+        <article class="fcard">
+          <div>
             <h3>Anything with a date gets a reminder</h3>
-            <p>The doctor's appointment, the electricity bill, your sister's birthday. Reminders ring even after you restart your phone, repeat every day, week or month, and can be snoozed with one tap.</p>
+            <p>The doctor's appointment, the electricity bill, your sister's birthday. They ring even after you restart your phone, they repeat and they can be snoozed with one tap.</p>
           </div>
-          <div class="row-phone"><img src="/assets/img/home/calendar.png" alt="Monthly calendar with each day's reminders" width="780" height="1484" loading="lazy" decoding="async"></div>
+          <img src="/assets/img/home/calendar.png" alt="Monthly calendar with each day's reminders" width="780" height="1484" loading="lazy" decoding="async">
         </article>
       </div>
-      <ul class="also">
-        <li>Don't feel like typing? Dictate it. It uses your phone's own speech recognition.</li>
-        <li>Templates for things you always write the same way, like the weekly minutes.</li>
-        <li>Any note can be saved as a PDF or shared as text.</li>
-        <li>A copy is saved every day in Documents/MiApunte, in case you change phones.</li>
+      <ul class="also3">
+        <li><b>Dictation</b><span>Don't feel like typing? Dictate it with your phone's speech recognition.</span></li>
+        <li><b>Attached PDF</b><span>Attach a PDF and the app suggests an excerpt made of its own sentences.</span></li>
+        <li><b>Templates</b><span>For things you always write the same way, like the weekly minutes.</span></li>
+        <li><b>PDF and text</b><span>Any note can be saved as a PDF or shared as text.</span></li>
+        <li><b>Daily backup</b><span>A copy in Documents/MiApunte, in case you change phones.</span></li>
+        <li><b>Dominoes</b><span>A scorekeeper for your game, with the score of every hand.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="money" id="money">
-    <div class="wrap">
-      <div class="money-text">
-        <h2>And if you want, your money too</h2>
-        <p>In the Money tab you log what you spend and what comes in. Take a photo of a receipt and the app fills in the expense with the store, the total and the date. You can also import your bank statement, set a budget for each category and make invoices and quotes as PDFs.</p>
-        <p class="detail">Receipts and bank statements are read on the phone itself. The app doesn't connect to your bank.</p>
-      </div>
-      <div class="money-phone"><img src="/assets/img/home/receipt-scan.png" alt="An expense filled in from a photo of a receipt" width="780" height="1484" loading="lazy" decoding="async"></div>
     </div>
   </section>
 
